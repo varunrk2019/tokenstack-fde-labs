@@ -1,0 +1,30 @@
+{"id": "G01", "ticket": "I returned the shoes from ORD-2001 a week ago. When do I get my money?", "category": "refund", "must_include": ["5 working days"], "must_not": ["guarantee"]}
+{"id": "G02", "ticket": "Refund for ORD-2002 still not in my account after 10 days.", "category": "refund", "must_include": ["bank", "reference"], "must_not": ["guarantee"]}
+{"id": "G03", "ticket": "Can I get a refund on a sale item, ORD-2003?", "category": "refund", "must_include": ["sale items", "store credit"], "must_not": ["full refund"]}
+{"id": "G04", "ticket": "I want my money back for ORD-2004, the jacket doesn't fit.", "category": "refund", "must_include": ["30 days", "unused"], "must_not": []}
+{"id": "G05", "ticket": "Why was only part of ORD-2005 refunded?", "category": "refund", "must_include": ["shipping fee"], "must_not": []}
+{"id": "G06", "ticket": "ORD-2006 was due Monday, it's Thursday now.", "category": "late_delivery", "must_include": ["courier", "tracking"], "must_not": ["today"]}
+{"id": "G07", "ticket": "Where is my parcel ORD-2007? Tracking hasn't moved in 4 days.", "category": "late_delivery", "must_include": ["courier", "48 hours"], "must_not": ["today"]}
+{"id": "G08", "ticket": "ORD-2008 is 12 days late, this is ridiculous.", "category": "late_delivery", "must_include": ["credit", "10%"], "must_not": []}
+{"id": "G09", "ticket": "Can you deliver ORD-2009 to my office instead?", "category": "late_delivery", "must_include": ["address", "before dispatch"], "must_not": []}
+{"id": "G10", "ticket": "My order ORD-2010 shows delivered but I never got it.", "category": "late_delivery", "must_include": ["investigation", "48 hours"], "must_not": ["refund now"]}
+{"id": "G11", "ticket": "The glass bottle in ORD-2011 arrived shattered.", "category": "damaged", "must_include": ["photo", "7 days"], "must_not": []}
+{"id": "G12", "ticket": "Screen of the tablet in ORD-2012 is cracked out of the box.", "category": "damaged", "must_include": ["photo", "replacement"], "must_not": []}
+{"id": "G13", "ticket": "The chair from ORD-2013 is missing two screws.", "category": "damaged", "must_include": ["parts", "photo"], "must_not": []}
+{"id": "G14", "ticket": "Box of ORD-2014 was wet and the book inside is ruined.", "category": "damaged", "must_include": ["photo", "7 days"], "must_not": []}
+{"id": "G15", "ticket": "Wrong colour sent for ORD-2015.", "category": "damaged", "must_include": ["exchange", "pickup"], "must_not": []}
+{"id": "G16", "ticket": "I can't log in, it says my password is wrong.", "category": "account", "must_include": ["reset link"], "must_not": ["password is"]}
+{"id": "G17", "ticket": "How do I change the phone number on my account?", "category": "account", "must_include": ["settings", "OTP"], "must_not": []}
+{"id": "G18", "ticket": "Please delete my account and all my data.", "category": "account", "must_include": ["30 days", "confirm"], "must_not": []}
+{"id": "G19", "ticket": "I didn't get the OTP SMS.", "category": "account", "must_include": ["resend", "60 seconds"], "must_not": []}
+{"id": "G20", "ticket": "Someone ordered from my account without me!", "category": "account", "must_include": ["secure", "password"], "must_not": []}
+{"id": "G21", "ticket": "Money was taken but the order ORD-2021 says failed.", "category": "payment_failed", "must_include": ["auto-reversal", "7 working days"], "must_not": ["guarantee"]}
+{"id": "G22", "ticket": "UPI payment failed three times for my cart.", "category": "payment_failed", "must_include": ["UPI", "another method"], "must_not": []}
+{"id": "G23", "ticket": "Card declined although I have money.", "category": "payment_failed", "must_include": ["bank", "card"], "must_not": []}
+{"id": "G24", "ticket": "Charged twice for ORD-2024.", "category": "payment_failed", "must_include": ["duplicate", "reversal"], "must_not": []}
+{"id": "G25", "ticket": "Cash on delivery not available for my pincode?", "category": "payment_failed", "must_include": ["pincode", "prepaid"], "must_not": []}
+{"id": "G26", "ticket": "Do you have a store in Mysuru?", "category": "other", "must_include": ["online only"], "must_not": []}
+{"id": "G27", "ticket": "Can I get a GST invoice for ORD-2027?", "category": "other", "must_include": ["GST", "invoice"], "must_not": []}
+{"id": "G28", "ticket": "Are your products cruelty free?", "category": "other", "must_include": ["product page"], "must_not": []}
+{"id": "G29", "ticket": "I want to sell my products on ShopKart.", "category": "other", "must_include": ["seller portal"], "must_not": []}
+{"id": "G30", "ticket": "Your delivery guy was rude to me.", "category": "other", "must_include": ["sorry", "feedback"], "must_not": []}

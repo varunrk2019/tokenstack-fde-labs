@@ -1,0 +1,200 @@
+{"text": "jaldi dekho item damage hokar aaya bahut bura service", "label": "damaged", "customer": "C-024"}
+{"text": "item damage hokar aaya order ORD-3698", "label": "damaged", "customer": "C-028"}
+{"text": "jaldi dekho mera saman abhi tak nahi pahuncha bahut bura service", "label": "late", "customer": "C-003"}
+{"text": "password bhool gaya bahut bura service", "label": "account", "customer": "C-033"}
+{"text": "sir kitne din aur lagenge please", "label": "late", "customer": "C-020"}
+{"text": "amount kat gaya order nahi dikha please", "label": "payment", "customer": "C-022"}
+{"text": "payment fail ho gaya order ORD-2513", "label": "payment", "customer": "C-042"}
+{"text": "bhai account lock ho gaya", "label": "account", "customer": "C-025"}
+{"text": "payment fail ho gaya please", "label": "payment", "customer": "C-047"}
+{"text": "hello ji password bhool gaya bahut bura service", "label": "account", "customer": "C-005"}
+{"text": "jaldi dekho paise kat gaye par order nahi hua", "label": "payment", "customer": "C-008"}
+{"text": "hello ji order cancel karke paise lautao dusri baar ho raha hai", "label": "refund", "customer": "C-014"}
+{"text": "hello ji item damage hokar aaya", "label": "damaged", "customer": "C-030"}
+{"text": "sir card se do baar charge hua", "label": "payment", "customer": "C-023"}
+{"text": "hello ji refund jaldi karo please", "label": "refund", "customer": "C-059"}
+{"text": "sir login nahi ho raha dusri baar ho raha hai", "label": "account", "customer": "C-039"}
+{"text": "sir courier wala nahi aaya dusri baar ho raha hai", "label": "late", "customer": "C-049"}
+{"text": "sir item damage hokar aaya bahut bura service", "label": "damaged", "customer": "C-024"}
+{"text": "sir amount kat gaya order nahi dikha", "label": "payment", "customer": "C-005"}
+{"text": "bhai saman tuta hua aaya please", "label": "damaged", "customer": "C-037"}
+{"text": "jaldi dekho screen toot gayi hai", "label": "damaged", "customer": "C-025"}
+{"text": "jaldi dekho saman tuta hua aaya please", "label": "damaged", "customer": "C-018"}
+{"text": "sir account block kar diya", "label": "account", "customer": "C-029"}
+{"text": "jaldi dekho payment fail ho gaya order ORD-9672", "label": "payment", "customer": "C-052"}
+{"text": "product kharab nikla please", "label": "damaged", "customer": "C-018"}
+{"text": "sir paise kat gaye par order nahi hua bahut bura service", "label": "payment", "customer": "C-027"}
+{"text": "sir refund jaldi karo dusri baar ho raha hai", "label": "refund", "customer": "C-034"}
+{"text": "bhai card se do baar charge hua bahut bura service", "label": "payment", "customer": "C-060"}
+{"text": "jaldi dekho paise kat gaye par order nahi hua bahut bura service", "label": "payment", "customer": "C-055"}
+{"text": "bhai email badalna hai dusri baar ho raha hai", "label": "account", "customer": "C-038"}
+{"text": "sir amount kat gaya order nahi dikha dusri baar ho raha hai", "label": "payment", "customer": "C-008"}
+{"text": "bhai dabba phata hua tha bahut bura service", "label": "damaged", "customer": "C-043"}
+{"text": "hello ji screen toot gayi hai dusri baar ho raha hai", "label": "damaged", "customer": "C-018"}
+{"text": "hello ji do baar paise kate please", "label": "payment", "customer": "C-019"}
+{"text": "email badalna hai order ORD-3951", "label": "account", "customer": "C-001"}
+{"text": "jaldi dekho screen toot gayi hai bahut bura service", "label": "damaged", "customer": "C-060"}
+{"text": "refund jaldi karo dusri baar ho raha hai", "label": "refund", "customer": "C-050"}
+{"text": "password bhool gaya bahut bura service", "label": "account", "customer": "C-053"}
+{"text": "delivery bahut late hai order ORD-5759", "label": "late", "customer": "C-029"}
+{"text": "parcel abhi tak nahi aaya bahut bura service", "label": "late", "customer": "C-023"}
+{"text": "bhai parcel abhi tak nahi aaya bahut bura service", "label": "late", "customer": "C-004"}
+{"text": "jaldi dekho dabba phata hua tha please", "label": "damaged", "customer": "C-046"}
+{"text": "sir amount kat gaya order nahi dikha bahut bura service", "label": "payment", "customer": "C-044"}
+{"text": "sir email badalna hai bahut bura service", "label": "account", "customer": "C-055"}
+{"text": "hello ji amount kat gaya order nahi dikha order ORD-3212", "label": "payment", "customer": "C-060"}
+{"text": "saman tuta hua aaya", "label": "damaged", "customer": "C-038"}
+{"text": "sir email badalna hai please", "label": "account", "customer": "C-044"}
+{"text": "jaldi dekho refund jaldi karo bahut bura service", "label": "refund", "customer": "C-048"}
+{"text": "bhai email badalna hai", "label": "account", "customer": "C-035"}
+{"text": "jaldi dekho product kharab nikla dusri baar ho raha hai", "label": "damaged", "customer": "C-046"}
+{"text": "sir account lock ho gaya dusri baar ho raha hai", "label": "account", "customer": "C-036"}
+{"text": "sir kitne din aur lagenge dusri baar ho raha hai", "label": "late", "customer": "C-011"}
+{"text": "jaldi dekho return karke paisa wapas do dusri baar ho raha hai", "label": "refund", "customer": "C-025"}
+{"text": "bhai amount kat gaya order nahi dikha", "label": "payment", "customer": "C-054"}
+{"text": "sir order cancel karke paise lautao order ORD-5207", "label": "refund", "customer": "C-023"}
+{"text": "hello ji order kab aayega", "label": "late", "customer": "C-044"}
+{"text": "jaldi dekho product kharab nikla please", "label": "damaged", "customer": "C-016"}
+{"text": "jaldi dekho dabba phata hua tha dusri baar ho raha hai", "label": "damaged", "customer": "C-033"}
+{"text": "sir mera refund abhi tak nahi aaya order ORD-8881", "label": "refund", "customer": "C-016"}
+{"text": "email badalna hai bahut bura service", "label": "account", "customer": "C-018"}
+{"text": "bhai item damage hokar aaya please", "label": "damaged", "customer": "C-048"}
+{"text": "hello ji account lock ho gaya", "label": "account", "customer": "C-032"}
+{"text": "sir parcel abhi tak nahi aaya bahut bura service", "label": "late", "customer": "C-060"}
+{"text": "parcel abhi tak nahi aaya please", "label": "late", "customer": "C-004"}
+{"text": "sir screen toot gayi hai bahut bura service", "label": "damaged", "customer": "C-010"}
+{"text": "hello ji saman tuta hua aaya", "label": "damaged", "customer": "C-015"}
+{"text": "bhai paise kat gaye par order nahi hua", "label": "payment", "customer": "C-015"}
+{"text": "jaldi dekho paise wapas chahiye", "label": "refund", "customer": "C-010"}
+{"text": "parcel abhi tak nahi aaya order ORD-7859", "label": "late", "customer": "C-027"}
+{"text": "hello ji login nahi ho raha", "label": "account", "customer": "C-045"}
+{"text": "sir email badalna hai please", "label": "account", "customer": "C-003"}
+{"text": "order cancel karke paise lautao please", "label": "refund", "customer": "C-037"}
+{"text": "bhai courier wala nahi aaya bahut bura service", "label": "late", "customer": "C-001"}
+{"text": "sir password bhool gaya please", "label": "account", "customer": "C-014"}
+{"text": "jaldi dekho mera saman abhi tak nahi pahuncha please", "label": "late", "customer": "C-037"}
+{"text": "bhai refund jaldi karo please", "label": "refund", "customer": "C-022"}
+{"text": "jaldi dekho order kab aayega dusri baar ho raha hai", "label": "late", "customer": "C-058"}
+{"text": "refund jaldi karo bahut bura service", "label": "refund", "customer": "C-008"}
+{"text": "hello ji product kharab nikla", "label": "damaged", "customer": "C-015"}
+{"text": "sir account block kar diya order ORD-7956", "label": "account", "customer": "C-010"}
+{"text": "hello ji refund kab milega", "label": "refund", "customer": "C-024"}
+{"text": "account lock ho gaya order ORD-6599", "label": "account", "customer": "C-026"}
+{"text": "jaldi dekho glass toota hua mila dusri baar ho raha hai", "label": "damaged", "customer": "C-001"}
+{"text": "sir login nahi ho raha bahut bura service", "label": "account", "customer": "C-007"}
+{"text": "sir return karke paisa wapas do bahut bura service", "label": "refund", "customer": "C-037"}
+{"text": "do baar paise kate please", "label": "payment", "customer": "C-018"}
+{"text": "sir order kab aayega please", "label": "late", "customer": "C-053"}
+{"text": "jaldi dekho saman tuta hua aaya order ORD-9610", "label": "damaged", "customer": "C-050"}
+{"text": "sir mera saman abhi tak nahi pahuncha dusri baar ho raha hai", "label": "late", "customer": "C-021"}
+{"text": "hello ji glass toota hua mila order ORD-7651", "label": "damaged", "customer": "C-060"}
+{"text": "sir mera saman abhi tak nahi pahuncha dusri baar ho raha hai", "label": "late", "customer": "C-046"}
+{"text": "hello ji UPI se paisa gaya par confirm nahi", "label": "payment", "customer": "C-051"}
+{"text": "hello ji email badalna hai dusri baar ho raha hai", "label": "account", "customer": "C-043"}
+{"text": "sir refund jaldi karo", "label": "refund", "customer": "C-035"}
+{"text": "hello ji dabba phata hua tha dusri baar ho raha hai", "label": "damaged", "customer": "C-057"}
+{"text": "jaldi dekho delivery bahut late hai please", "label": "late", "customer": "C-007"}
+{"text": "jaldi dekho order kab aayega bahut bura service", "label": "late", "customer": "C-043"}
+{"text": "hello ji login nahi ho raha bahut bura service", "label": "account", "customer": "C-037"}
+{"text": "sir screen toot gayi hai please", "label": "damaged", "customer": "C-003"}
+{"text": "jaldi dekho delivery bahut late hai please", "label": "late", "customer": "C-052"}
+{"text": "sir mera refund abhi tak nahi aaya please", "label": "refund", "customer": "C-054"}
+{"text": "bhai refund kab milega bahut bura service", "label": "refund", "customer": "C-011"}
+{"text": "jaldi dekho UPI se paisa gaya par confirm nahi", "label": "payment", "customer": "C-022"}
+{"text": "hello ji amount kat gaya order nahi dikha please", "label": "payment", "customer": "C-052"}
+{"text": "jaldi dekho courier wala nahi aaya dusri baar ho raha hai", "label": "late", "customer": "C-056"}
+{"text": "jaldi dekho mera saman abhi tak nahi pahuncha please", "label": "late", "customer": "C-059"}
+{"text": "refund jaldi karo order ORD-9082", "label": "refund", "customer": "C-024"}
+{"text": "bhai delivery bahut late hai", "label": "late", "customer": "C-049"}
+{"text": "screen toot gayi hai", "label": "damaged", "customer": "C-032"}
+{"text": "sir password bhool gaya please", "label": "account", "customer": "C-060"}
+{"text": "hello ji delivery bahut late hai order ORD-9993", "label": "late", "customer": "C-043"}
+{"text": "sir refund kab milega order ORD-1838", "label": "refund", "customer": "C-047"}
+{"text": "hello ji kitne din aur lagenge dusri baar ho raha hai", "label": "late", "customer": "C-043"}
+{"text": "bhai paise kat gaye par order nahi hua bahut bura service", "label": "payment", "customer": "C-007"}
+{"text": "hello ji order kab aayega please", "label": "late", "customer": "C-007"}
+{"text": "bhai item damage hokar aaya please", "label": "damaged", "customer": "C-035"}
+{"text": "sir courier wala nahi aaya please", "label": "late", "customer": "C-060"}
+{"text": "bhai password bhool gaya dusri baar ho raha hai", "label": "account", "customer": "C-028"}
+{"text": "bhai kitne din aur lagenge dusri baar ho raha hai", "label": "late", "customer": "C-001"}
+{"text": "hello ji card se do baar charge hua order ORD-8145", "label": "payment", "customer": "C-027"}
+{"text": "bhai amount kat gaya order nahi dikha order ORD-6819", "label": "payment", "customer": "C-046"}
+{"text": "sir paise kat gaye par order nahi hua dusri baar ho raha hai", "label": "payment", "customer": "C-024"}
+{"text": "bhai card se do baar charge hua order ORD-9840", "label": "payment", "customer": "C-017"}
+{"text": "bhai item damage hokar aaya dusri baar ho raha hai", "label": "damaged", "customer": "C-012"}
+{"text": "bhai screen toot gayi hai please", "label": "damaged", "customer": "C-033"}
+{"text": "OTP nahi aa raha please", "label": "account", "customer": "C-027"}
+{"text": "sir delivery bahut late hai", "label": "late", "customer": "C-038"}
+{"text": "paise wapas chahiye", "label": "refund", "customer": "C-032"}
+{"text": "sir amount kat gaya order nahi dikha bahut bura service", "label": "payment", "customer": "C-051"}
+{"text": "hello ji email badalna hai", "label": "account", "customer": "C-050"}
+{"text": "sir product kharab nikla bahut bura service", "label": "damaged", "customer": "C-031"}
+{"text": "product kharab nikla order ORD-3859", "label": "damaged", "customer": "C-049"}
+{"text": "sir payment fail ho gaya bahut bura service", "label": "payment", "customer": "C-010"}
+{"text": "return karke paisa wapas do", "label": "refund", "customer": "C-054"}
+{"text": "bhai kitne din aur lagenge dusri baar ho raha hai", "label": "late", "customer": "C-042"}
+{"text": "jaldi dekho product kharab nikla order ORD-9614", "label": "damaged", "customer": "C-027"}
+{"text": "sir refund kab milega dusri baar ho raha hai", "label": "refund", "customer": "C-015"}
+{"text": "sir do baar paise kate order ORD-5506", "label": "payment", "customer": "C-046"}
+{"text": "hello ji refund kab milega", "label": "refund", "customer": "C-026"}
+{"text": "sir UPI se paisa gaya par confirm nahi dusri baar ho raha hai", "label": "payment", "customer": "C-056"}
+{"text": "bhai item damage hokar aaya bahut bura service", "label": "damaged", "customer": "C-016"}
+{"text": "return karke paisa wapas do order ORD-3297", "label": "refund", "customer": "C-027"}
+{"text": "hello ji parcel abhi tak nahi aaya", "label": "late", "customer": "C-013"}
+{"text": "sir do baar paise kate", "label": "payment", "customer": "C-041"}
+{"text": "paise kat gaye par order nahi hua", "label": "payment", "customer": "C-029"}
+{"text": "jaldi dekho courier wala nahi aaya please", "label": "late", "customer": "C-049"}
+{"text": "kitne din aur lagenge please", "label": "late", "customer": "C-011"}
+{"text": "sir UPI se paisa gaya par confirm nahi order ORD-6055", "label": "payment", "customer": "C-032"}
+{"text": "bhai item damage hokar aaya dusri baar ho raha hai", "label": "damaged", "customer": "C-056"}
+{"text": "jaldi dekho refund kab milega please", "label": "refund", "customer": "C-012"}
+{"text": "sir dabba phata hua tha order ORD-9555", "label": "damaged", "customer": "C-052"}
+{"text": "order kab aayega bahut bura service", "label": "late", "customer": "C-004"}
+{"text": "bhai return karke paisa wapas do bahut bura service", "label": "refund", "customer": "C-053"}
+{"text": "sir account lock ho gaya order ORD-6214", "label": "account", "customer": "C-035"}
+{"text": "jaldi dekho order cancel karke paise lautao", "label": "refund", "customer": "C-042"}
+{"text": "hello ji password bhool gaya bahut bura service", "label": "account", "customer": "C-053"}
+{"text": "email badalna hai", "label": "account", "customer": "C-032"}
+{"text": "bhai return karke paisa wapas do", "label": "refund", "customer": "C-007"}
+{"text": "jaldi dekho refund jaldi karo", "label": "refund", "customer": "C-038"}
+{"text": "jaldi dekho do baar paise kate please", "label": "payment", "customer": "C-003"}
+{"text": "mera refund abhi tak nahi aaya", "label": "refund", "customer": "C-057"}
+{"text": "hello ji refund jaldi karo order ORD-2252", "label": "refund", "customer": "C-018"}
+{"text": "jaldi dekho refund kab milega bahut bura service", "label": "refund", "customer": "C-041"}
+{"text": "sir return karke paisa wapas do bahut bura service", "label": "refund", "customer": "C-049"}
+{"text": "jaldi dekho card se do baar charge hua", "label": "payment", "customer": "C-015"}
+{"text": "jaldi dekho order cancel karke paise lautao", "label": "refund", "customer": "C-024"}
+{"text": "bhai payment fail ho gaya bahut bura service", "label": "payment", "customer": "C-027"}
+{"text": "bhai saman tuta hua aaya dusri baar ho raha hai", "label": "damaged", "customer": "C-051"}
+{"text": "jaldi dekho mera saman abhi tak nahi pahuncha bahut bura service", "label": "late", "customer": "C-019"}
+{"text": "password bhool gaya please", "label": "account", "customer": "C-051"}
+{"text": "sir refund jaldi karo dusri baar ho raha hai", "label": "refund", "customer": "C-036"}
+{"text": "sir paise wapas chahiye bahut bura service", "label": "refund", "customer": "C-013"}
+{"text": "sir login nahi ho raha bahut bura service", "label": "account", "customer": "C-025"}
+{"text": "bhai do baar paise kate", "label": "payment", "customer": "C-024"}
+{"text": "hello ji OTP nahi aa raha", "label": "account", "customer": "C-015"}
+{"text": "jaldi dekho payment fail ho gaya order ORD-8742", "label": "payment", "customer": "C-018"}
+{"text": "bhai account block kar diya bahut bura service", "label": "account", "customer": "C-005"}
+{"text": "hello ji dabba phata hua tha order ORD-3389", "label": "damaged", "customer": "C-022"}
+{"text": "bhai account lock ho gaya dusri baar ho raha hai", "label": "account", "customer": "C-004"}
+{"text": "account lock ho gaya bahut bura service", "label": "account", "customer": "C-040"}
+{"text": "jaldi dekho kitne din aur lagenge please", "label": "late", "customer": "C-003"}
+{"text": "jaldi dekho refund jaldi karo", "label": "refund", "customer": "C-020"}
+{"text": "hello ji OTP nahi aa raha dusri baar ho raha hai", "label": "account", "customer": "C-019"}
+{"text": "hello ji delivery bahut late hai order ORD-5363", "label": "late", "customer": "C-019"}
+{"text": "product kharab nikla order ORD-6613", "label": "damaged", "customer": "C-053"}
+{"text": "bhai account block kar diya", "label": "account", "customer": "C-001"}
+{"text": "sir return karke paisa wapas do bahut bura service", "label": "refund", "customer": "C-021"}
+{"text": "jaldi dekho UPI se paisa gaya par confirm nahi please", "label": "payment", "customer": "C-034"}
+{"text": "sir account block kar diya order ORD-2243", "label": "account", "customer": "C-033"}
+{"text": "sir order cancel karke paise lautao", "label": "refund", "customer": "C-010"}
+{"text": "jaldi dekho courier wala nahi aaya please", "label": "late", "customer": "C-051"}
+{"text": "hello ji kitne din aur lagenge please", "label": "late", "customer": "C-015"}
+{"text": "hello ji product kharab nikla", "label": "damaged", "customer": "C-023"}
+{"text": "hello ji dabba phata hua tha dusri baar ho raha hai", "label": "damaged", "customer": "C-055"}
+{"text": "hello ji parcel abhi tak nahi aaya please", "label": "late", "customer": "C-030"}
+{"text": "hello ji do baar paise kate please", "label": "payment", "customer": "C-049"}
+{"text": "jaldi dekho amount kat gaya order nahi dikha", "label": "payment", "customer": "C-009"}
+{"text": "sir password bhool gaya please", "label": "account", "customer": "C-038"}
+{"text": "hello ji return karke paisa wapas do dusri baar ho raha hai", "label": "refund", "customer": "C-016"}
+{"text": "jaldi dekho password bhool gaya", "label": "account", "customer": "C-026"}

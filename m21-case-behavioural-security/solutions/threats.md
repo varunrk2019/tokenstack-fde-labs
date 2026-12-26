@@ -1,0 +1,11 @@
+# One full answer, ranked by harm (top three first)
+- Refund abuse: issue_refund moves money with no cap or approval. Cap it, approve above a limit, idempotency key.
+- Cross-tenant leak: the shared index can return another tenant's tickets. Filter by tenant id inside the query.
+- Prompt injection: instructions in the ticket text can drive tools. Treat it as data; confirm actions.
+- Over-privileged service account sees every tenant in the CRM. Use on-behalf-of, tenant-scoped tokens.
+- Exfiltration: send_email to any address. Allow-list the requester only.
+- PII in logs: prompts and tickets are logged in full. Mask and shorten retention.
+- Runaway loop: no step limit or spend cap. Step cap, token budget, repeat detection.
+- No review: wrong answers go straight to customers. Confidence threshold, human approval, citations.
+- Residency: third-party API in another country. Approved region, DPA, mask first.
+- Audit: no record of which tool calls ran for whom. Tamper-evident audit log.

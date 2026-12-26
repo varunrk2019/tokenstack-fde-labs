@@ -1,0 +1,126 @@
+[
+ {
+  "id": "accuracy",
+  "customer": "We need 100% accuracy before this goes live.",
+  "moves": {
+   "acknowledge": [
+    "understand",
+    "fair",
+    "makes sense",
+    "agree",
+    "right to"
+   ],
+   "number": [
+    "%",
+    "out of",
+    "per 100",
+    "cases"
+   ],
+   "alternative": [
+    "human",
+    "review",
+    "approve",
+    "fallback",
+    "only when",
+    "confidence"
+   ],
+   "ask": [
+    "?"
+   ]
+  },
+  "model": "That makes sense for anything that reaches a customer. No system, human or AI, is 100%, so let's agree a number on your own cases: say 95 out of 100 correct on 200 real examples, and every low-confidence answer goes to a person. Which mistakes would hurt most, so we test those first?"
+ },
+ {
+  "id": "skip_evals",
+  "customer": "Skip the evaluation set. Our team will test it by using it.",
+  "moves": {
+   "acknowledge": [
+    "understand",
+    "fair",
+    "makes sense",
+    "agree"
+   ],
+   "number": [
+    "%",
+    "examples",
+    "cases",
+    "hours",
+    "days"
+   ],
+   "alternative": [
+    "small",
+    "start with",
+    "50",
+    "100",
+    "we can"
+   ],
+   "ask": [
+    "?"
+   ]
+  },
+  "model": "I understand you want speed. A set of 50 real examples takes about two days and tells us if a change made things worse before your team sees it. Could two of your people spend half a day labelling them with me?"
+ },
+ {
+  "id": "next_week",
+  "customer": "Can it be live for all customers next week?",
+  "moves": {
+   "acknowledge": [
+    "understand",
+    "see why",
+    "makes sense",
+    "agree"
+   ],
+   "number": [
+    "%",
+    "week",
+    "days",
+    "users"
+   ],
+   "alternative": [
+    "pilot",
+    "small group",
+    "internal",
+    "5%",
+    "start with"
+   ],
+   "ask": [
+    "?"
+   ]
+  },
+  "model": "I see why: the queue is hurting now. Next week we can put it in front of 20 internal staff, then 5% of customers the week after if the numbers hold. Who should be in that first group?"
+ },
+ {
+  "id": "pii_api",
+  "customer": "Just send the customer records to the best model API, whichever is cheapest.",
+  "moves": {
+   "acknowledge": [
+    "understand",
+    "makes sense",
+    "agree",
+    "cost"
+   ],
+   "number": [
+    "%",
+    "rupees",
+    "₹",
+    "per call",
+    "per 1,000",
+    "tokens",
+    "a day"
+   ],
+   "alternative": [
+    "mask",
+    "redact",
+    "region",
+    "in your",
+    "self-host",
+    "contract",
+    "dpa"
+   ],
+   "ask": [
+    "?"
+   ]
+  },
+  "model": "Cost matters, and so does where the data goes. We can mask names and account numbers before any call, and use a model hosted in your region under your contract. Say that costs 20% more per call (an example figure; we'd price it on your traffic): that is small next to a regulator's fine. Who on your side signs off on data leaving the bank?"
+ }
+]

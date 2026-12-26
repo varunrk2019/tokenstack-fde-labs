@@ -1,0 +1,5 @@
+[project]
+name = "m13-ship"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["fastapi==0.168.4", "uvicorn==0.54.0", "openai==3.76.1", "pydantic==2.13.5", "httpx==0.29.0"]

@@ -1,0 +1,9 @@
+[
+ {"id": "D1", "title": "Vendor A pricing page", "date": "2026-11-02", "text": "Vendor A charges $0.10 per GB-month for vector storage and $2 per million queries. Prices changed on 1 November 2026."},
+ {"id": "D2", "title": "Vendor A pricing page (archived)", "date": "2025-06-01", "text": "Vendor A charged $0.25 per GB-month for vector storage in 2025. This page is out of date."},
+ {"id": "D3", "title": "Vendor B pricing page", "date": "2026-10-15", "text": "Vendor B charges $0.08 per GB-month for vector storage and $4 per million queries, with a $50 monthly minimum."},
+ {"id": "D4", "title": "Vendor B security page", "date": "2026-09-01", "text": "Vendor B offers an India region in Mumbai and SOC 2 Type II. Customer data is not used for training."},
+ {"id": "D5", "title": "Vendor A security page", "date": "2026-08-20", "text": "Vendor A has regions in the US and EU only. SOC 2 Type II report available on request."},
+ {"id": "D6", "title": "Blog: choosing a vector database", "date": "2024-03-10", "text": "A general blog post comparing vector databases. It has no current prices."},
+ {"id": "D7", "title": "Vendor C pricing page", "date": "2026-12-01", "text": "Vendor C is self-hosted and open source; you pay only for your own servers."}
+]

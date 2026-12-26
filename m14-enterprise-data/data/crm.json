@@ -1,0 +1,32 @@
+[
+ {
+  "crm_id": "CRM-1",
+  "name": "Asha Rao",
+  "city": "Bengaluru"
+ },
+ {
+  "crm_id": "CRM-2",
+  "name": "Ravi Kumar",
+  "city": "Mumbai"
+ },
+ {
+  "crm_id": "CRM-3",
+  "name": "Rahul Gupta",
+  "city": "Bengaluru"
+ },
+ {
+  "crm_id": "CRM-4",
+  "name": "Rahul Gupte",
+  "city": "Pune"
+ },
+ {
+  "crm_id": "CRM-5",
+  "name": "Fathima Khan",
+  "city": "Chennai"
+ },
+ {
+  "crm_id": "CRM-6",
+  "name": "Priya Nair",
+  "city": "Pune"
+ }
+]

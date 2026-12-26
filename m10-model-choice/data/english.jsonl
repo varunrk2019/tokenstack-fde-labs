@@ -1,0 +1,600 @@
+{"text": "please help, payment failed at checkout please help", "label": "payment", "customer": "C-171"}
+{"text": "hello, refund not received yet very bad service", "label": "refund", "customer": "C-123"}
+{"text": "please help, my account got blocked order ORD-9282", "label": "account", "customer": "C-036"}
+{"text": "the glass is shattered", "label": "damaged", "customer": "C-175"}
+{"text": "hello, cancel and refund very bad service", "label": "refund", "customer": "C-092"}
+{"text": "cannot log in", "label": "account", "customer": "C-143"}
+{"text": "please help, the glass is shattered", "label": "damaged", "customer": "C-102"}
+{"text": "received a damaged product please help", "label": "damaged", "customer": "C-147"}
+{"text": "return and refund please very bad service", "label": "refund", "customer": "C-185"}
+{"text": "please help, OTP not coming order ORD-8633", "label": "account", "customer": "C-120"}
+{"text": "urgent: my order has not arrived this is the second time", "label": "late", "customer": "C-082"}
+{"text": "hello, delivery is delayed again please help", "label": "late", "customer": "C-009"}
+{"text": "hi, payment failed at checkout", "label": "payment", "customer": "C-003"}
+{"text": "hi, I want my money back please help", "label": "refund", "customer": "C-082"}
+{"text": "urgent: I want my money back order ORD-5403", "label": "refund", "customer": "C-173"}
+{"text": "urgent: card was debited two times please help", "label": "payment", "customer": "C-055"}
+{"text": "hi, forgot my password this is the second time", "label": "account", "customer": "C-100"}
+{"text": "hi, courier has not come this is the second time", "label": "late", "customer": "C-100"}
+{"text": "money deducted but order failed please help", "label": "payment", "customer": "C-111"}
+{"text": "cannot log in very bad service", "label": "account", "customer": "C-195"}
+{"text": "hi, the item arrived broken order ORD-6036", "label": "damaged", "customer": "C-015"}
+{"text": "hi, money deducted but order failed", "label": "payment", "customer": "C-126"}
+{"text": "hi, parcel is late", "label": "late", "customer": "C-091"}
+{"text": "hello, the glass is shattered this is the second time", "label": "damaged", "customer": "C-176"}
+{"text": "when will I get the refund please help", "label": "refund", "customer": "C-068"}
+{"text": "hello, OTP not coming order ORD-7044", "label": "account", "customer": "C-148"}
+{"text": "hi, OTP not coming please help", "label": "account", "customer": "C-168"}
+{"text": "urgent: the glass is shattered this is the second time", "label": "damaged", "customer": "C-092"}
+{"text": "forgot my password very bad service", "label": "account", "customer": "C-168"}
+{"text": "please help, my account got blocked please help", "label": "account", "customer": "C-042"}
+{"text": "parcel is late very bad service", "label": "late", "customer": "C-081"}
+{"text": "hello, my order has not arrived please help", "label": "late", "customer": "C-127"}
+{"text": "it came torn this is the second time", "label": "damaged", "customer": "C-100"}
+{"text": "urgent: where is my order, it is overdue please help", "label": "late", "customer": "C-080"}
+{"text": "please help, account is locked this is the second time", "label": "account", "customer": "C-008"}
+{"text": "urgent: OTP not coming please help", "label": "account", "customer": "C-017"}
+{"text": "please help, please refund my order", "label": "refund", "customer": "C-188"}
+{"text": "hi, card was debited two times please help", "label": "payment", "customer": "C-109"}
+{"text": "urgent: it came torn please help", "label": "damaged", "customer": "C-152"}
+{"text": "please help, forgot my password this is the second time", "label": "account", "customer": "C-148"}
+{"text": "refund not received yet order ORD-2251", "label": "refund", "customer": "C-093"}
+{"text": "hi, card was debited two times please help", "label": "payment", "customer": "C-008"}
+{"text": "OTP not coming please help", "label": "account", "customer": "C-032"}
+{"text": "urgent: parcel is late", "label": "late", "customer": "C-190"}
+{"text": "please help, box was crushed and product damaged please help", "label": "damaged", "customer": "C-159"}
+{"text": "courier has not come this is the second time", "label": "late", "customer": "C-156"}
+{"text": "urgent: card was debited two times", "label": "payment", "customer": "C-163"}
+{"text": "hi, please refund my order", "label": "refund", "customer": "C-004"}
+{"text": "please help, cannot log in very bad service", "label": "account", "customer": "C-060"}
+{"text": "urgent: parcel is late", "label": "late", "customer": "C-029"}
+{"text": "please help, cancel and refund this is the second time", "label": "refund", "customer": "C-083"}
+{"text": "amount debited but no confirmation please help", "label": "payment", "customer": "C-070"}
+{"text": "received a damaged product this is the second time", "label": "damaged", "customer": "C-103"}
+{"text": "urgent: account is locked very bad service", "label": "account", "customer": "C-169"}
+{"text": "hi, UPI payment pending", "label": "payment", "customer": "C-136"}
+{"text": "hello, it came torn this is the second time", "label": "damaged", "customer": "C-168"}
+{"text": "hi, still waiting for my package this is the second time", "label": "late", "customer": "C-054"}
+{"text": "please help, charged twice very bad service", "label": "payment", "customer": "C-144"}
+{"text": "hi, box was crushed and product damaged order ORD-6602", "label": "damaged", "customer": "C-109"}
+{"text": "hi, payment failed at checkout please help", "label": "payment", "customer": "C-160"}
+{"text": "my order has not arrived order ORD-9289", "label": "late", "customer": "C-172"}
+{"text": "urgent: screen is cracked please help", "label": "damaged", "customer": "C-110"}
+{"text": "hello, charged twice order ORD-1189", "label": "payment", "customer": "C-094"}
+{"text": "hello, my order has not arrived very bad service", "label": "late", "customer": "C-023"}
+{"text": "urgent: cancel and refund please help", "label": "refund", "customer": "C-073"}
+{"text": "please help, charged twice very bad service", "label": "payment", "customer": "C-106"}
+{"text": "hello, I want my money back this is the second time", "label": "refund", "customer": "C-021"}
+{"text": "please help, cannot log in order ORD-6636", "label": "account", "customer": "C-165"}
+{"text": "hi, card was debited two times order ORD-8304", "label": "payment", "customer": "C-111"}
+{"text": "hi, when will I get the refund order ORD-7461", "label": "refund", "customer": "C-031"}
+{"text": "hi, UPI payment pending order ORD-3433", "label": "payment", "customer": "C-163"}
+{"text": "please help, card was debited two times this is the second time", "label": "payment", "customer": "C-012"}
+{"text": "hello, account is locked this is the second time", "label": "account", "customer": "C-107"}
+{"text": "hello, the item arrived broken very bad service", "label": "damaged", "customer": "C-163"}
+{"text": "please help, payment failed at checkout very bad service", "label": "payment", "customer": "C-106"}
+{"text": "hi, received a damaged product", "label": "damaged", "customer": "C-172"}
+{"text": "I want my money back order ORD-4831", "label": "refund", "customer": "C-147"}
+{"text": "hello, return and refund please please help", "label": "refund", "customer": "C-130"}
+{"text": "hi, the item arrived broken very bad service", "label": "damaged", "customer": "C-107"}
+{"text": "when will I get the refund this is the second time", "label": "refund", "customer": "C-165"}
+{"text": "my account got blocked order ORD-2754", "label": "account", "customer": "C-064"}
+{"text": "hi, still waiting for my package", "label": "late", "customer": "C-006"}
+{"text": "please help, want to change my email please help", "label": "account", "customer": "C-122"}
+{"text": "hello, received a damaged product very bad service", "label": "damaged", "customer": "C-093"}
+{"text": "hi, amount debited but no confirmation please help", "label": "payment", "customer": "C-043"}
+{"text": "urgent: cannot log in this is the second time", "label": "account", "customer": "C-093"}
+{"text": "hi, UPI payment pending very bad service", "label": "payment", "customer": "C-020"}
+{"text": "please help, return and refund please this is the second time", "label": "refund", "customer": "C-127"}
+{"text": "please help, my order has not arrived this is the second time", "label": "late", "customer": "C-148"}
+{"text": "screen is cracked this is the second time", "label": "damaged", "customer": "C-006"}
+{"text": "hello, delivery is delayed again please help", "label": "late", "customer": "C-190"}
+{"text": "hello, money deducted but order failed please help", "label": "payment", "customer": "C-151"}
+{"text": "please help, payment failed at checkout very bad service", "label": "payment", "customer": "C-088"}
+{"text": "hi, return and refund please order ORD-2685", "label": "refund", "customer": "C-090"}
+{"text": "where is my order, it is overdue please help", "label": "late", "customer": "C-022"}
+{"text": "urgent: still waiting for my package this is the second time", "label": "late", "customer": "C-172"}
+{"text": "please help, charged twice", "label": "payment", "customer": "C-133"}
+{"text": "courier has not come order ORD-1606", "label": "late", "customer": "C-027"}
+{"text": "urgent: card was debited two times this is the second time", "label": "payment", "customer": "C-075"}
+{"text": "urgent: amount debited but no confirmation this is the second time", "label": "payment", "customer": "C-021"}
+{"text": "account is locked", "label": "account", "customer": "C-078"}
+{"text": "hello, where is my order, it is overdue this is the second time", "label": "late", "customer": "C-083"}
+{"text": "please help, cancel and refund this is the second time", "label": "refund", "customer": "C-178"}
+{"text": "please help, my account got blocked please help", "label": "account", "customer": "C-068"}
+{"text": "please help, UPI payment pending please help", "label": "payment", "customer": "C-106"}
+{"text": "want to change my email", "label": "account", "customer": "C-159"}
+{"text": "hello, payment failed at checkout", "label": "payment", "customer": "C-157"}
+{"text": "urgent: received a damaged product", "label": "damaged", "customer": "C-166"}
+{"text": "payment failed at checkout very bad service", "label": "payment", "customer": "C-189"}
+{"text": "please help, courier has not come order ORD-1522", "label": "late", "customer": "C-080"}
+{"text": "please help, received a damaged product order ORD-9693", "label": "damaged", "customer": "C-179"}
+{"text": "urgent: card was debited two times", "label": "payment", "customer": "C-020"}
+{"text": "hello, UPI payment pending please help", "label": "payment", "customer": "C-192"}
+{"text": "hello, OTP not coming very bad service", "label": "account", "customer": "C-005"}
+{"text": "still waiting for my package this is the second time", "label": "late", "customer": "C-066"}
+{"text": "UPI payment pending", "label": "payment", "customer": "C-049"}
+{"text": "charged twice please help", "label": "payment", "customer": "C-197"}
+{"text": "hello, card was debited two times", "label": "payment", "customer": "C-098"}
+{"text": "hello, want to change my email very bad service", "label": "account", "customer": "C-195"}
+{"text": "please help, refund not received yet please help", "label": "refund", "customer": "C-017"}
+{"text": "please help, box was crushed and product damaged order ORD-4630", "label": "damaged", "customer": "C-167"}
+{"text": "I want my money back", "label": "refund", "customer": "C-192"}
+{"text": "box was crushed and product damaged very bad service", "label": "damaged", "customer": "C-086"}
+{"text": "refund not received yet very bad service", "label": "refund", "customer": "C-102"}
+{"text": "hi, parcel is late order ORD-9447", "label": "late", "customer": "C-104"}
+{"text": "my account got blocked please help", "label": "account", "customer": "C-074"}
+{"text": "hello, OTP not coming", "label": "account", "customer": "C-083"}
+{"text": "hello, still waiting for my package", "label": "late", "customer": "C-100"}
+{"text": "please help, charged twice", "label": "payment", "customer": "C-044"}
+{"text": "please help, box was crushed and product damaged", "label": "damaged", "customer": "C-180"}
+{"text": "hi, charged twice please help", "label": "payment", "customer": "C-125"}
+{"text": "please help, box was crushed and product damaged order ORD-6726", "label": "damaged", "customer": "C-094"}
+{"text": "please help, refund not received yet please help", "label": "refund", "customer": "C-158"}
+{"text": "urgent: box was crushed and product damaged", "label": "damaged", "customer": "C-058"}
+{"text": "please help, I want my money back this is the second time", "label": "refund", "customer": "C-038"}
+{"text": "hi, the item arrived broken this is the second time", "label": "damaged", "customer": "C-170"}
+{"text": "urgent: account is locked please help", "label": "account", "customer": "C-151"}
+{"text": "want to change my email please help", "label": "account", "customer": "C-058"}
+{"text": "please help, courier has not come", "label": "late", "customer": "C-149"}
+{"text": "hello, still waiting for my package", "label": "late", "customer": "C-183"}
+{"text": "hi, refund not received yet this is the second time", "label": "refund", "customer": "C-039"}
+{"text": "urgent: the glass is shattered order ORD-9301", "label": "damaged", "customer": "C-079"}
+{"text": "please help, refund not received yet this is the second time", "label": "refund", "customer": "C-054"}
+{"text": "card was debited two times", "label": "payment", "customer": "C-066"}
+{"text": "when will I get the refund very bad service", "label": "refund", "customer": "C-019"}
+{"text": "urgent: where is my order, it is overdue order ORD-1002", "label": "late", "customer": "C-019"}
+{"text": "hello, forgot my password", "label": "account", "customer": "C-056"}
+{"text": "urgent: money deducted but order failed order ORD-3873", "label": "payment", "customer": "C-058"}
+{"text": "hi, refund not received yet please help", "label": "refund", "customer": "C-174"}
+{"text": "charged twice order ORD-1719", "label": "payment", "customer": "C-113"}
+{"text": "please help, when will I get the refund this is the second time", "label": "refund", "customer": "C-188"}
+{"text": "return and refund please this is the second time", "label": "refund", "customer": "C-087"}
+{"text": "I want my money back", "label": "refund", "customer": "C-056"}
+{"text": "please help, UPI payment pending please help", "label": "payment", "customer": "C-032"}
+{"text": "received a damaged product", "label": "damaged", "customer": "C-133"}
+{"text": "please help, the glass is shattered this is the second time", "label": "damaged", "customer": "C-044"}
+{"text": "urgent: it came torn this is the second time", "label": "damaged", "customer": "C-174"}
+{"text": "want to change my email please help", "label": "account", "customer": "C-084"}
+{"text": "hi, delivery is delayed again this is the second time", "label": "late", "customer": "C-009"}
+{"text": "hi, payment failed at checkout", "label": "payment", "customer": "C-065"}
+{"text": "hello, still waiting for my package order ORD-3287", "label": "late", "customer": "C-141"}
+{"text": "account is locked order ORD-3667", "label": "account", "customer": "C-171"}
+{"text": "hello, still waiting for my package order ORD-5042", "label": "late", "customer": "C-040"}
+{"text": "please help, my account got blocked", "label": "account", "customer": "C-076"}
+{"text": "urgent: account is locked this is the second time", "label": "account", "customer": "C-028"}
+{"text": "hi, it came torn very bad service", "label": "damaged", "customer": "C-055"}
+{"text": "hi, box was crushed and product damaged this is the second time", "label": "damaged", "customer": "C-093"}
+{"text": "hello, OTP not coming very bad service", "label": "account", "customer": "C-122"}
+{"text": "hello, where is my order, it is overdue this is the second time", "label": "late", "customer": "C-066"}
+{"text": "hello, it came torn this is the second time", "label": "damaged", "customer": "C-004"}
+{"text": "cannot log in this is the second time", "label": "account", "customer": "C-042"}
+{"text": "please help, it came torn please help", "label": "damaged", "customer": "C-159"}
+{"text": "urgent: UPI payment pending order ORD-4800", "label": "payment", "customer": "C-023"}
+{"text": "hi, UPI payment pending please help", "label": "payment", "customer": "C-027"}
+{"text": "please help, screen is cracked this is the second time", "label": "damaged", "customer": "C-110"}
+{"text": "urgent: cannot log in", "label": "account", "customer": "C-196"}
+{"text": "urgent: when will I get the refund this is the second time", "label": "refund", "customer": "C-108"}
+{"text": "hi, please refund my order please help", "label": "refund", "customer": "C-198"}
+{"text": "please help, money deducted but order failed please help", "label": "payment", "customer": "C-179"}
+{"text": "hi, amount debited but no confirmation please help", "label": "payment", "customer": "C-154"}
+{"text": "please help, cancel and refund please help", "label": "refund", "customer": "C-070"}
+{"text": "hi, the glass is shattered this is the second time", "label": "damaged", "customer": "C-003"}
+{"text": "hi, charged twice order ORD-2060", "label": "payment", "customer": "C-167"}
+{"text": "please help, the item arrived broken this is the second time", "label": "damaged", "customer": "C-130"}
+{"text": "please help, my order has not arrived", "label": "late", "customer": "C-084"}
+{"text": "urgent: cannot log in", "label": "account", "customer": "C-037"}
+{"text": "urgent: card was debited two times order ORD-6624", "label": "payment", "customer": "C-178"}
+{"text": "cancel and refund this is the second time", "label": "refund", "customer": "C-028"}
+{"text": "please help, card was debited two times very bad service", "label": "payment", "customer": "C-031"}
+{"text": "please help, where is my order, it is overdue order ORD-5712", "label": "late", "customer": "C-159"}
+{"text": "hi, I want my money back", "label": "refund", "customer": "C-108"}
+{"text": "please help, I want my money back this is the second time", "label": "refund", "customer": "C-131"}
+{"text": "urgent: received a damaged product", "label": "damaged", "customer": "C-196"}
+{"text": "urgent: my account got blocked this is the second time", "label": "account", "customer": "C-129"}
+{"text": "hello, cancel and refund", "label": "refund", "customer": "C-075"}
+{"text": "hi, the glass is shattered very bad service", "label": "damaged", "customer": "C-059"}
+{"text": "it came torn very bad service", "label": "damaged", "customer": "C-191"}
+{"text": "urgent: the item arrived broken this is the second time", "label": "damaged", "customer": "C-101"}
+{"text": "hello, return and refund please please help", "label": "refund", "customer": "C-123"}
+{"text": "hello, UPI payment pending order ORD-8474", "label": "payment", "customer": "C-018"}
+{"text": "urgent: cannot log in very bad service", "label": "account", "customer": "C-074"}
+{"text": "hi, card was debited two times order ORD-4849", "label": "payment", "customer": "C-192"}
+{"text": "please help, payment failed at checkout very bad service", "label": "payment", "customer": "C-121"}
+{"text": "hello, courier has not come please help", "label": "late", "customer": "C-076"}
+{"text": "urgent: charged twice", "label": "payment", "customer": "C-178"}
+{"text": "hello, received a damaged product", "label": "damaged", "customer": "C-142"}
+{"text": "hi, money deducted but order failed very bad service", "label": "payment", "customer": "C-096"}
+{"text": "my account got blocked order ORD-3544", "label": "account", "customer": "C-122"}
+{"text": "urgent: parcel is late", "label": "late", "customer": "C-159"}
+{"text": "return and refund please order ORD-3849", "label": "refund", "customer": "C-026"}
+{"text": "hello, want to change my email please help", "label": "account", "customer": "C-155"}
+{"text": "hi, charged twice order ORD-4714", "label": "payment", "customer": "C-052"}
+{"text": "hello, return and refund please order ORD-3448", "label": "refund", "customer": "C-073"}
+{"text": "hi, payment failed at checkout very bad service", "label": "payment", "customer": "C-089"}
+{"text": "hi, still waiting for my package", "label": "late", "customer": "C-106"}
+{"text": "charged twice this is the second time", "label": "payment", "customer": "C-191"}
+{"text": "please help, return and refund please please help", "label": "refund", "customer": "C-089"}
+{"text": "hi, payment failed at checkout very bad service", "label": "payment", "customer": "C-174"}
+{"text": "please help, delivery is delayed again please help", "label": "late", "customer": "C-112"}
+{"text": "hello, cannot log in very bad service", "label": "account", "customer": "C-116"}
+{"text": "urgent: box was crushed and product damaged", "label": "damaged", "customer": "C-027"}
+{"text": "hi, forgot my password", "label": "account", "customer": "C-029"}
+{"text": "urgent: I want my money back this is the second time", "label": "refund", "customer": "C-085"}
+{"text": "hello, where is my order, it is overdue order ORD-3598", "label": "late", "customer": "C-035"}
+{"text": "payment failed at checkout this is the second time", "label": "payment", "customer": "C-109"}
+{"text": "please help, received a damaged product", "label": "damaged", "customer": "C-026"}
+{"text": "hello, money deducted but order failed", "label": "payment", "customer": "C-153"}
+{"text": "my account got blocked this is the second time", "label": "account", "customer": "C-064"}
+{"text": "please help, the glass is shattered very bad service", "label": "damaged", "customer": "C-052"}
+{"text": "please help, amount debited but no confirmation", "label": "payment", "customer": "C-034"}
+{"text": "urgent: want to change my email please help", "label": "account", "customer": "C-039"}
+{"text": "urgent: want to change my email", "label": "account", "customer": "C-134"}
+{"text": "hi, card was debited two times this is the second time", "label": "payment", "customer": "C-034"}
+{"text": "box was crushed and product damaged very bad service", "label": "damaged", "customer": "C-078"}
+{"text": "UPI payment pending order ORD-9864", "label": "payment", "customer": "C-053"}
+{"text": "my order has not arrived please help", "label": "late", "customer": "C-188"}
+{"text": "please help, amount debited but no confirmation", "label": "payment", "customer": "C-083"}
+{"text": "forgot my password very bad service", "label": "account", "customer": "C-156"}
+{"text": "amount debited but no confirmation very bad service", "label": "payment", "customer": "C-047"}
+{"text": "hello, cannot log in please help", "label": "account", "customer": "C-057"}
+{"text": "please help, cancel and refund this is the second time", "label": "refund", "customer": "C-120"}
+{"text": "urgent: still waiting for my package this is the second time", "label": "late", "customer": "C-077"}
+{"text": "urgent: forgot my password this is the second time", "label": "account", "customer": "C-185"}
+{"text": "please help, delivery is delayed again", "label": "late", "customer": "C-060"}
+{"text": "hello, still waiting for my package this is the second time", "label": "late", "customer": "C-108"}
+{"text": "hi, still waiting for my package very bad service", "label": "late", "customer": "C-199"}
+{"text": "hello, it came torn very bad service", "label": "damaged", "customer": "C-014"}
+{"text": "hello, screen is cracked very bad service", "label": "damaged", "customer": "C-034"}
+{"text": "urgent: parcel is late this is the second time", "label": "late", "customer": "C-048"}
+{"text": "please help, return and refund please", "label": "refund", "customer": "C-060"}
+{"text": "urgent: account is locked please help", "label": "account", "customer": "C-047"}
+{"text": "hi, account is locked this is the second time", "label": "account", "customer": "C-039"}
+{"text": "hello, courier has not come", "label": "late", "customer": "C-164"}
+{"text": "screen is cracked please help", "label": "damaged", "customer": "C-195"}
+{"text": "urgent: cannot log in please help", "label": "account", "customer": "C-054"}
+{"text": "please help, it came torn order ORD-8546", "label": "damaged", "customer": "C-172"}
+{"text": "hi, UPI payment pending order ORD-8659", "label": "payment", "customer": "C-157"}
+{"text": "hello, card was debited two times order ORD-6467", "label": "payment", "customer": "C-129"}
+{"text": "hello, parcel is late please help", "label": "late", "customer": "C-157"}
+{"text": "hello, please refund my order very bad service", "label": "refund", "customer": "C-038"}
+{"text": "please help, parcel is late this is the second time", "label": "late", "customer": "C-176"}
+{"text": "please help, I want my money back this is the second time", "label": "refund", "customer": "C-095"}
+{"text": "please help, I want my money back order ORD-8154", "label": "refund", "customer": "C-191"}
+{"text": "please refund my order", "label": "refund", "customer": "C-121"}
+{"text": "hi, refund not received yet very bad service", "label": "refund", "customer": "C-006"}
+{"text": "hi, still waiting for my package", "label": "late", "customer": "C-005"}
+{"text": "hello, charged twice order ORD-7065", "label": "payment", "customer": "C-059"}
+{"text": "it came torn this is the second time", "label": "damaged", "customer": "C-096"}
+{"text": "hello, cannot log in", "label": "account", "customer": "C-116"}
+{"text": "I want my money back", "label": "refund", "customer": "C-021"}
+{"text": "urgent: the item arrived broken this is the second time", "label": "damaged", "customer": "C-098"}
+{"text": "urgent: OTP not coming very bad service", "label": "account", "customer": "C-031"}
+{"text": "hello, the glass is shattered order ORD-5912", "label": "damaged", "customer": "C-138"}
+{"text": "my order has not arrived order ORD-8634", "label": "late", "customer": "C-123"}
+{"text": "hello, box was crushed and product damaged please help", "label": "damaged", "customer": "C-016"}
+{"text": "please help, payment failed at checkout very bad service", "label": "payment", "customer": "C-160"}
+{"text": "OTP not coming please help", "label": "account", "customer": "C-144"}
+{"text": "hi, UPI payment pending", "label": "payment", "customer": "C-172"}
+{"text": "where is my order, it is overdue very bad service", "label": "late", "customer": "C-158"}
+{"text": "please help, cannot log in please help", "label": "account", "customer": "C-148"}
+{"text": "please help, account is locked very bad service", "label": "account", "customer": "C-116"}
+{"text": "hi, refund not received yet this is the second time", "label": "refund", "customer": "C-036"}
+{"text": "hello, I want my money back order ORD-1189", "label": "refund", "customer": "C-087"}
+{"text": "screen is cracked please help", "label": "damaged", "customer": "C-025"}
+{"text": "urgent: received a damaged product please help", "label": "damaged", "customer": "C-030"}
+{"text": "please help, when will I get the refund", "label": "refund", "customer": "C-071"}
+{"text": "courier has not come", "label": "late", "customer": "C-183"}
+{"text": "hi, my order has not arrived very bad service", "label": "late", "customer": "C-085"}
+{"text": "when will I get the refund order ORD-1788", "label": "refund", "customer": "C-138"}
+{"text": "urgent: account is locked order ORD-9587", "label": "account", "customer": "C-054"}
+{"text": "hello, return and refund please this is the second time", "label": "refund", "customer": "C-178"}
+{"text": "urgent: money deducted but order failed", "label": "payment", "customer": "C-148"}
+{"text": "the glass is shattered", "label": "damaged", "customer": "C-048"}
+{"text": "please help, still waiting for my package", "label": "late", "customer": "C-012"}
+{"text": "charged twice this is the second time", "label": "payment", "customer": "C-190"}
+{"text": "the item arrived broken", "label": "damaged", "customer": "C-138"}
+{"text": "please help, amount debited but no confirmation order ORD-7381", "label": "payment", "customer": "C-119"}
+{"text": "hi, screen is cracked this is the second time", "label": "damaged", "customer": "C-090"}
+{"text": "hi, received a damaged product order ORD-8433", "label": "damaged", "customer": "C-163"}
+{"text": "hi, still waiting for my package very bad service", "label": "late", "customer": "C-141"}
+{"text": "hello, OTP not coming very bad service", "label": "account", "customer": "C-125"}
+{"text": "hello, account is locked this is the second time", "label": "account", "customer": "C-159"}
+{"text": "please help, my order has not arrived this is the second time", "label": "late", "customer": "C-025"}
+{"text": "hi, screen is cracked", "label": "damaged", "customer": "C-088"}
+{"text": "hello, charged twice", "label": "payment", "customer": "C-130"}
+{"text": "urgent: UPI payment pending order ORD-8314", "label": "payment", "customer": "C-018"}
+{"text": "hi, want to change my email very bad service", "label": "account", "customer": "C-167"}
+{"text": "urgent: card was debited two times very bad service", "label": "payment", "customer": "C-165"}
+{"text": "hello, screen is cracked very bad service", "label": "damaged", "customer": "C-011"}
+{"text": "hello, my order has not arrived please help", "label": "late", "customer": "C-080"}
+{"text": "please help, refund not received yet order ORD-4283", "label": "refund", "customer": "C-193"}
+{"text": "hi, parcel is late order ORD-9078", "label": "late", "customer": "C-143"}
+{"text": "hi, payment failed at checkout", "label": "payment", "customer": "C-174"}
+{"text": "courier has not come please help", "label": "late", "customer": "C-005"}
+{"text": "urgent: my account got blocked please help", "label": "account", "customer": "C-025"}
+{"text": "hi, amount debited but no confirmation", "label": "payment", "customer": "C-183"}
+{"text": "please help, OTP not coming order ORD-5564", "label": "account", "customer": "C-081"}
+{"text": "please help, screen is cracked this is the second time", "label": "damaged", "customer": "C-037"}
+{"text": "hi, box was crushed and product damaged order ORD-6253", "label": "damaged", "customer": "C-103"}
+{"text": "refund not received yet very bad service", "label": "refund", "customer": "C-066"}
+{"text": "return and refund please please help", "label": "refund", "customer": "C-165"}
+{"text": "hi, forgot my password", "label": "account", "customer": "C-180"}
+{"text": "please help, return and refund please order ORD-1913", "label": "refund", "customer": "C-026"}
+{"text": "box was crushed and product damaged", "label": "damaged", "customer": "C-184"}
+{"text": "courier has not come", "label": "late", "customer": "C-059"}
+{"text": "the glass is shattered this is the second time", "label": "damaged", "customer": "C-136"}
+{"text": "please help, cancel and refund", "label": "refund", "customer": "C-199"}
+{"text": "hello, courier has not come this is the second time", "label": "late", "customer": "C-044"}
+{"text": "hi, where is my order, it is overdue very bad service", "label": "late", "customer": "C-169"}
+{"text": "hello, screen is cracked please help", "label": "damaged", "customer": "C-100"}
+{"text": "urgent: delivery is delayed again this is the second time", "label": "late", "customer": "C-128"}
+{"text": "urgent: account is locked this is the second time", "label": "account", "customer": "C-167"}
+{"text": "amount debited but no confirmation", "label": "payment", "customer": "C-039"}
+{"text": "urgent: parcel is late please help", "label": "late", "customer": "C-012"}
+{"text": "please help, cancel and refund very bad service", "label": "refund", "customer": "C-199"}
+{"text": "received a damaged product this is the second time", "label": "damaged", "customer": "C-060"}
+{"text": "urgent: payment failed at checkout", "label": "payment", "customer": "C-027"}
+{"text": "urgent: card was debited two times", "label": "payment", "customer": "C-132"}
+{"text": "account is locked order ORD-9204", "label": "account", "customer": "C-195"}
+{"text": "please help, charged twice very bad service", "label": "payment", "customer": "C-005"}
+{"text": "hi, please refund my order please help", "label": "refund", "customer": "C-149"}
+{"text": "urgent: payment failed at checkout very bad service", "label": "payment", "customer": "C-109"}
+{"text": "charged twice", "label": "payment", "customer": "C-016"}
+{"text": "please help, amount debited but no confirmation please help", "label": "payment", "customer": "C-184"}
+{"text": "hi, it came torn very bad service", "label": "damaged", "customer": "C-196"}
+{"text": "hello, OTP not coming very bad service", "label": "account", "customer": "C-084"}
+{"text": "charged twice order ORD-1291", "label": "payment", "customer": "C-071"}
+{"text": "hello, account is locked please help", "label": "account", "customer": "C-004"}
+{"text": "hi, where is my order, it is overdue very bad service", "label": "late", "customer": "C-150"}
+{"text": "hi, parcel is late please help", "label": "late", "customer": "C-159"}
+{"text": "delivery is delayed again please help", "label": "late", "customer": "C-111"}
+{"text": "hi, parcel is late", "label": "late", "customer": "C-009"}
+{"text": "payment failed at checkout", "label": "payment", "customer": "C-005"}
+{"text": "please help, cancel and refund this is the second time", "label": "refund", "customer": "C-157"}
+{"text": "hello, delivery is delayed again very bad service", "label": "late", "customer": "C-068"}
+{"text": "urgent: amount debited but no confirmation very bad service", "label": "payment", "customer": "C-106"}
+{"text": "hello, charged twice very bad service", "label": "payment", "customer": "C-003"}
+{"text": "hello, received a damaged product please help", "label": "damaged", "customer": "C-082"}
+{"text": "hi, still waiting for my package very bad service", "label": "late", "customer": "C-157"}
+{"text": "the glass is shattered", "label": "damaged", "customer": "C-067"}
+{"text": "urgent: where is my order, it is overdue", "label": "late", "customer": "C-028"}
+{"text": "please help, charged twice this is the second time", "label": "payment", "customer": "C-010"}
+{"text": "hi, my order has not arrived very bad service", "label": "late", "customer": "C-193"}
+{"text": "hello, cannot log in very bad service", "label": "account", "customer": "C-156"}
+{"text": "hello, charged twice order ORD-4597", "label": "payment", "customer": "C-192"}
+{"text": "hi, forgot my password order ORD-3641", "label": "account", "customer": "C-163"}
+{"text": "hello, account is locked order ORD-1367", "label": "account", "customer": "C-063"}
+{"text": "hi, charged twice order ORD-9092", "label": "payment", "customer": "C-098"}
+{"text": "hi, screen is cracked very bad service", "label": "damaged", "customer": "C-076"}
+{"text": "hi, cannot log in very bad service", "label": "account", "customer": "C-091"}
+{"text": "hello, please refund my order very bad service", "label": "refund", "customer": "C-127"}
+{"text": "box was crushed and product damaged", "label": "damaged", "customer": "C-018"}
+{"text": "urgent: return and refund please please help", "label": "refund", "customer": "C-075"}
+{"text": "please help, delivery is delayed again this is the second time", "label": "late", "customer": "C-108"}
+{"text": "please help, refund not received yet very bad service", "label": "refund", "customer": "C-167"}
+{"text": "hi, account is locked please help", "label": "account", "customer": "C-153"}
+{"text": "account is locked very bad service", "label": "account", "customer": "C-084"}
+{"text": "hi, still waiting for my package", "label": "late", "customer": "C-169"}
+{"text": "urgent: refund not received yet please help", "label": "refund", "customer": "C-162"}
+{"text": "please help, screen is cracked please help", "label": "damaged", "customer": "C-127"}
+{"text": "urgent: please refund my order please help", "label": "refund", "customer": "C-046"}
+{"text": "hi, courier has not come please help", "label": "late", "customer": "C-144"}
+{"text": "received a damaged product please help", "label": "damaged", "customer": "C-096"}
+{"text": "where is my order, it is overdue please help", "label": "late", "customer": "C-037"}
+{"text": "please help, it came torn order ORD-2964", "label": "damaged", "customer": "C-181"}
+{"text": "please help, cancel and refund please help", "label": "refund", "customer": "C-108"}
+{"text": "hi, want to change my email", "label": "account", "customer": "C-037"}
+{"text": "urgent: cancel and refund please help", "label": "refund", "customer": "C-047"}
+{"text": "hi, forgot my password this is the second time", "label": "account", "customer": "C-112"}
+{"text": "hello, refund not received yet", "label": "refund", "customer": "C-174"}
+{"text": "hello, screen is cracked order ORD-5053", "label": "damaged", "customer": "C-048"}
+{"text": "OTP not coming", "label": "account", "customer": "C-004"}
+{"text": "urgent: where is my order, it is overdue", "label": "late", "customer": "C-165"}
+{"text": "hello, screen is cracked this is the second time", "label": "damaged", "customer": "C-137"}
+{"text": "hello, cannot log in order ORD-9263", "label": "account", "customer": "C-131"}
+{"text": "hi, money deducted but order failed very bad service", "label": "payment", "customer": "C-037"}
+{"text": "payment failed at checkout this is the second time", "label": "payment", "customer": "C-141"}
+{"text": "hello, where is my order, it is overdue please help", "label": "late", "customer": "C-162"}
+{"text": "hi, refund not received yet", "label": "refund", "customer": "C-092"}
+{"text": "hello, the item arrived broken order ORD-7236", "label": "damaged", "customer": "C-114"}
+{"text": "hi, still waiting for my package this is the second time", "label": "late", "customer": "C-069"}
+{"text": "hello, parcel is late", "label": "late", "customer": "C-072"}
+{"text": "hello, charged twice this is the second time", "label": "payment", "customer": "C-198"}
+{"text": "hello, forgot my password very bad service", "label": "account", "customer": "C-195"}
+{"text": "hi, amount debited but no confirmation this is the second time", "label": "payment", "customer": "C-123"}
+{"text": "urgent: the glass is shattered order ORD-8355", "label": "damaged", "customer": "C-064"}
+{"text": "hello, the item arrived broken order ORD-1894", "label": "damaged", "customer": "C-128"}
+{"text": "hi, please refund my order this is the second time", "label": "refund", "customer": "C-181"}
+{"text": "my account got blocked order ORD-5402", "label": "account", "customer": "C-162"}
+{"text": "hello, it came torn", "label": "damaged", "customer": "C-090"}
+{"text": "OTP not coming order ORD-2064", "label": "account", "customer": "C-016"}
+{"text": "hi, received a damaged product please help", "label": "damaged", "customer": "C-163"}
+{"text": "urgent: amount debited but no confirmation this is the second time", "label": "payment", "customer": "C-033"}
+{"text": "I want my money back", "label": "refund", "customer": "C-174"}
+{"text": "hi, account is locked order ORD-9134", "label": "account", "customer": "C-021"}
+{"text": "hi, received a damaged product order ORD-1555", "label": "damaged", "customer": "C-004"}
+{"text": "hello, courier has not come this is the second time", "label": "late", "customer": "C-069"}
+{"text": "please help, account is locked very bad service", "label": "account", "customer": "C-188"}
+{"text": "urgent: it came torn this is the second time", "label": "damaged", "customer": "C-119"}
+{"text": "urgent: received a damaged product order ORD-1406", "label": "damaged", "customer": "C-041"}
+{"text": "my order has not arrived this is the second time", "label": "late", "customer": "C-025"}
+{"text": "urgent: please refund my order order ORD-3697", "label": "refund", "customer": "C-139"}
+{"text": "urgent: the glass is shattered please help", "label": "damaged", "customer": "C-172"}
+{"text": "hello, I want my money back order ORD-8588", "label": "refund", "customer": "C-103"}
+{"text": "hello, parcel is late order ORD-1791", "label": "late", "customer": "C-019"}
+{"text": "amount debited but no confirmation order ORD-2392", "label": "payment", "customer": "C-142"}
+{"text": "please help, OTP not coming very bad service", "label": "account", "customer": "C-053"}
+{"text": "hello, delivery is delayed again very bad service", "label": "late", "customer": "C-186"}
+{"text": "please help, want to change my email this is the second time", "label": "account", "customer": "C-132"}
+{"text": "urgent: return and refund please order ORD-3837", "label": "refund", "customer": "C-060"}
+{"text": "please help, money deducted but order failed order ORD-8410", "label": "payment", "customer": "C-178"}
+{"text": "urgent: received a damaged product please help", "label": "damaged", "customer": "C-196"}
+{"text": "UPI payment pending this is the second time", "label": "payment", "customer": "C-073"}
+{"text": "hi, OTP not coming please help", "label": "account", "customer": "C-124"}
+{"text": "please help, it came torn", "label": "damaged", "customer": "C-014"}
+{"text": "received a damaged product this is the second time", "label": "damaged", "customer": "C-168"}
+{"text": "please help, forgot my password order ORD-4070", "label": "account", "customer": "C-013"}
+{"text": "hello, want to change my email order ORD-7843", "label": "account", "customer": "C-132"}
+{"text": "hello, box was crushed and product damaged", "label": "damaged", "customer": "C-070"}
+{"text": "it came torn this is the second time", "label": "damaged", "customer": "C-026"}
+{"text": "return and refund please", "label": "refund", "customer": "C-017"}
+{"text": "hello, my account got blocked please help", "label": "account", "customer": "C-200"}
+{"text": "hello, refund not received yet very bad service", "label": "refund", "customer": "C-149"}
+{"text": "urgent: OTP not coming this is the second time", "label": "account", "customer": "C-091"}
+{"text": "please help, amount debited but no confirmation please help", "label": "payment", "customer": "C-091"}
+{"text": "hi, forgot my password order ORD-7832", "label": "account", "customer": "C-171"}
+{"text": "hi, account is locked please help", "label": "account", "customer": "C-032"}
+{"text": "hello, still waiting for my package very bad service", "label": "late", "customer": "C-049"}
+{"text": "hello, return and refund please very bad service", "label": "refund", "customer": "C-169"}
+{"text": "hello, the glass is shattered please help", "label": "damaged", "customer": "C-115"}
+{"text": "hi, still waiting for my package", "label": "late", "customer": "C-068"}
+{"text": "hello, I want my money back please help", "label": "refund", "customer": "C-037"}
+{"text": "parcel is late very bad service", "label": "late", "customer": "C-151"}
+{"text": "hello, delivery is delayed again very bad service", "label": "late", "customer": "C-104"}
+{"text": "urgent: please refund my order order ORD-1666", "label": "refund", "customer": "C-097"}
+{"text": "hello, courier has not come very bad service", "label": "late", "customer": "C-073"}
+{"text": "hello, the glass is shattered please help", "label": "damaged", "customer": "C-170"}
+{"text": "urgent: account is locked", "label": "account", "customer": "C-133"}
+{"text": "urgent: please refund my order please help", "label": "refund", "customer": "C-115"}
+{"text": "hi, delivery is delayed again order ORD-9635", "label": "late", "customer": "C-057"}
+{"text": "please help, it came torn order ORD-9572", "label": "damaged", "customer": "C-068"}
+{"text": "amount debited but no confirmation please help", "label": "payment", "customer": "C-075"}
+{"text": "amount debited but no confirmation please help", "label": "payment", "customer": "C-033"}
+{"text": "OTP not coming", "label": "account", "customer": "C-193"}
+{"text": "urgent: parcel is late very bad service", "label": "late", "customer": "C-058"}
+{"text": "hello, still waiting for my package this is the second time", "label": "late", "customer": "C-178"}
+{"text": "hello, refund not received yet please help", "label": "refund", "customer": "C-186"}
+{"text": "urgent: please refund my order very bad service", "label": "refund", "customer": "C-118"}
+{"text": "courier has not come this is the second time", "label": "late", "customer": "C-161"}
+{"text": "urgent: parcel is late this is the second time", "label": "late", "customer": "C-115"}
+{"text": "amount debited but no confirmation very bad service", "label": "payment", "customer": "C-100"}
+{"text": "please refund my order this is the second time", "label": "refund", "customer": "C-097"}
+{"text": "please help, it came torn very bad service", "label": "damaged", "customer": "C-056"}
+{"text": "hello, card was debited two times", "label": "payment", "customer": "C-066"}
+{"text": "hi, still waiting for my package very bad service", "label": "late", "customer": "C-059"}
+{"text": "hello, cancel and refund this is the second time", "label": "refund", "customer": "C-073"}
+{"text": "hello, please refund my order please help", "label": "refund", "customer": "C-021"}
+{"text": "hello, box was crushed and product damaged this is the second time", "label": "damaged", "customer": "C-185"}
+{"text": "hello, want to change my email very bad service", "label": "account", "customer": "C-025"}
+{"text": "cannot log in please help", "label": "account", "customer": "C-146"}
+{"text": "charged twice", "label": "payment", "customer": "C-099"}
+{"text": "my account got blocked", "label": "account", "customer": "C-179"}
+{"text": "hello, want to change my email this is the second time", "label": "account", "customer": "C-168"}
+{"text": "please help, return and refund please this is the second time", "label": "refund", "customer": "C-119"}
+{"text": "please refund my order order ORD-7881", "label": "refund", "customer": "C-021"}
+{"text": "urgent: want to change my email very bad service", "label": "account", "customer": "C-010"}
+{"text": "my order has not arrived please help", "label": "late", "customer": "C-022"}
+{"text": "urgent: the item arrived broken this is the second time", "label": "damaged", "customer": "C-020"}
+{"text": "hi, cannot log in very bad service", "label": "account", "customer": "C-192"}
+{"text": "urgent: received a damaged product very bad service", "label": "damaged", "customer": "C-136"}
+{"text": "urgent: screen is cracked order ORD-7346", "label": "damaged", "customer": "C-176"}
+{"text": "parcel is late very bad service", "label": "late", "customer": "C-150"}
+{"text": "hello, want to change my email please help", "label": "account", "customer": "C-001"}
+{"text": "please help, box was crushed and product damaged", "label": "damaged", "customer": "C-102"}
+{"text": "the item arrived broken", "label": "damaged", "customer": "C-178"}
+{"text": "hi, the item arrived broken this is the second time", "label": "damaged", "customer": "C-131"}
+{"text": "hello, my order has not arrived", "label": "late", "customer": "C-104"}
+{"text": "hello, courier has not come order ORD-8976", "label": "late", "customer": "C-017"}
+{"text": "please help, courier has not come", "label": "late", "customer": "C-003"}
+{"text": "hi, box was crushed and product damaged this is the second time", "label": "damaged", "customer": "C-008"}
+{"text": "when will I get the refund very bad service", "label": "refund", "customer": "C-100"}
+{"text": "please help, OTP not coming this is the second time", "label": "account", "customer": "C-155"}
+{"text": "hello, OTP not coming order ORD-2437", "label": "account", "customer": "C-013"}
+{"text": "received a damaged product this is the second time", "label": "damaged", "customer": "C-155"}
+{"text": "hi, money deducted but order failed order ORD-2648", "label": "payment", "customer": "C-168"}
+{"text": "hello, forgot my password this is the second time", "label": "account", "customer": "C-062"}
+{"text": "refund not received yet order ORD-7642", "label": "refund", "customer": "C-078"}
+{"text": "hello, parcel is late", "label": "late", "customer": "C-098"}
+{"text": "please help, delivery is delayed again", "label": "late", "customer": "C-133"}
+{"text": "hi, still waiting for my package", "label": "late", "customer": "C-013"}
+{"text": "hi, please refund my order please help", "label": "refund", "customer": "C-090"}
+{"text": "urgent: I want my money back very bad service", "label": "refund", "customer": "C-172"}
+{"text": "return and refund please", "label": "refund", "customer": "C-101"}
+{"text": "hello, cancel and refund this is the second time", "label": "refund", "customer": "C-070"}
+{"text": "please help, please refund my order", "label": "refund", "customer": "C-023"}
+{"text": "hello, still waiting for my package order ORD-4442", "label": "late", "customer": "C-176"}
+{"text": "urgent: forgot my password very bad service", "label": "account", "customer": "C-199"}
+{"text": "hello, the glass is shattered please help", "label": "damaged", "customer": "C-012"}
+{"text": "hello, please refund my order please help", "label": "refund", "customer": "C-057"}
+{"text": "hello, card was debited two times this is the second time", "label": "payment", "customer": "C-090"}
+{"text": "when will I get the refund this is the second time", "label": "refund", "customer": "C-012"}
+{"text": "hello, the glass is shattered order ORD-2837", "label": "damaged", "customer": "C-026"}
+{"text": "please help, card was debited two times order ORD-1296", "label": "payment", "customer": "C-099"}
+{"text": "urgent: my account got blocked very bad service", "label": "account", "customer": "C-171"}
+{"text": "please help, still waiting for my package please help", "label": "late", "customer": "C-039"}
+{"text": "hello, charged twice order ORD-2274", "label": "payment", "customer": "C-145"}
+{"text": "hi, card was debited two times this is the second time", "label": "payment", "customer": "C-081"}
+{"text": "please help, forgot my password this is the second time", "label": "account", "customer": "C-002"}
+{"text": "hi, where is my order, it is overdue please help", "label": "late", "customer": "C-155"}
+{"text": "urgent: where is my order, it is overdue very bad service", "label": "late", "customer": "C-166"}
+{"text": "please help, UPI payment pending very bad service", "label": "payment", "customer": "C-180"}
+{"text": "urgent: my order has not arrived this is the second time", "label": "late", "customer": "C-103"}
+{"text": "please help, where is my order, it is overdue very bad service", "label": "late", "customer": "C-176"}
+{"text": "urgent: UPI payment pending", "label": "payment", "customer": "C-161"}
+{"text": "please help, I want my money back very bad service", "label": "refund", "customer": "C-101"}
+{"text": "hi, return and refund please very bad service", "label": "refund", "customer": "C-192"}
+{"text": "please help, money deducted but order failed order ORD-5921", "label": "payment", "customer": "C-028"}
+{"text": "hi, when will I get the refund this is the second time", "label": "refund", "customer": "C-134"}
+{"text": "hi, UPI payment pending very bad service", "label": "payment", "customer": "C-133"}
+{"text": "still waiting for my package order ORD-9856", "label": "late", "customer": "C-023"}
+{"text": "please help, refund not received yet please help", "label": "refund", "customer": "C-103"}
+{"text": "account is locked this is the second time", "label": "account", "customer": "C-158"}
+{"text": "payment failed at checkout please help", "label": "payment", "customer": "C-097"}
+{"text": "when will I get the refund please help", "label": "refund", "customer": "C-013"}
+{"text": "hi, my account got blocked", "label": "account", "customer": "C-093"}
+{"text": "please help, it came torn very bad service", "label": "damaged", "customer": "C-134"}
+{"text": "hi, when will I get the refund order ORD-2789", "label": "refund", "customer": "C-082"}
+{"text": "hi, want to change my email very bad service", "label": "account", "customer": "C-166"}
+{"text": "card was debited two times order ORD-7332", "label": "payment", "customer": "C-065"}
+{"text": "hello, parcel is late this is the second time", "label": "late", "customer": "C-015"}
+{"text": "cannot log in please help", "label": "account", "customer": "C-156"}
+{"text": "please help, the item arrived broken please help", "label": "damaged", "customer": "C-108"}
+{"text": "please help, screen is cracked please help", "label": "damaged", "customer": "C-117"}
+{"text": "urgent: received a damaged product please help", "label": "damaged", "customer": "C-034"}
+{"text": "hi, amount debited but no confirmation please help", "label": "payment", "customer": "C-054"}
+{"text": "delivery is delayed again very bad service", "label": "late", "customer": "C-107"}
+{"text": "please help, my account got blocked", "label": "account", "customer": "C-093"}
+{"text": "urgent: UPI payment pending very bad service", "label": "payment", "customer": "C-049"}
+{"text": "still waiting for my package", "label": "late", "customer": "C-138"}
+{"text": "please help, please refund my order order ORD-5576", "label": "refund", "customer": "C-160"}
+{"text": "please help, box was crushed and product damaged order ORD-3352", "label": "damaged", "customer": "C-066"}
+{"text": "urgent: box was crushed and product damaged this is the second time", "label": "damaged", "customer": "C-044"}
+{"text": "hello, cannot log in this is the second time", "label": "account", "customer": "C-177"}
+{"text": "urgent: when will I get the refund", "label": "refund", "customer": "C-061"}
+{"text": "urgent: please refund my order", "label": "refund", "customer": "C-041"}
+{"text": "hello, account is locked", "label": "account", "customer": "C-044"}
+{"text": "hello, account is locked please help", "label": "account", "customer": "C-050"}
+{"text": "hi, still waiting for my package order ORD-5552", "label": "late", "customer": "C-036"}
+{"text": "hi, delivery is delayed again this is the second time", "label": "late", "customer": "C-114"}
+{"text": "urgent: parcel is late", "label": "late", "customer": "C-154"}
+{"text": "urgent: box was crushed and product damaged very bad service", "label": "damaged", "customer": "C-139"}
+{"text": "urgent: return and refund please very bad service", "label": "refund", "customer": "C-164"}
+{"text": "hi, please refund my order this is the second time", "label": "refund", "customer": "C-067"}
+{"text": "hello, my order has not arrived please help", "label": "late", "customer": "C-059"}
+{"text": "card was debited two times please help", "label": "payment", "customer": "C-041"}
+{"text": "where is my order, it is overdue please help", "label": "late", "customer": "C-014"}
+{"text": "received a damaged product order ORD-3366", "label": "damaged", "customer": "C-180"}
+{"text": "where is my order, it is overdue please help", "label": "late", "customer": "C-023"}
+{"text": "hello, cancel and refund very bad service", "label": "refund", "customer": "C-133"}
+{"text": "please help, my account got blocked order ORD-1090", "label": "account", "customer": "C-190"}
+{"text": "hello, I want my money back", "label": "refund", "customer": "C-016"}
+{"text": "please help, it came torn please help", "label": "damaged", "customer": "C-008"}
+{"text": "please help, cancel and refund order ORD-9219", "label": "refund", "customer": "C-034"}
+{"text": "urgent: return and refund please very bad service", "label": "refund", "customer": "C-140"}
+{"text": "please help, I want my money back", "label": "refund", "customer": "C-020"}
+{"text": "want to change my email", "label": "account", "customer": "C-108"}
+{"text": "urgent: the item arrived broken this is the second time", "label": "damaged", "customer": "C-062"}
+{"text": "urgent: UPI payment pending very bad service", "label": "payment", "customer": "C-098"}
+{"text": "hi, please refund my order very bad service", "label": "refund", "customer": "C-024"}
+{"text": "hi, received a damaged product very bad service", "label": "damaged", "customer": "C-187"}
+{"text": "hello, delivery is delayed again", "label": "late", "customer": "C-132"}
+{"text": "hello, delivery is delayed again order ORD-9610", "label": "late", "customer": "C-142"}
+{"text": "return and refund please please help", "label": "refund", "customer": "C-103"}
+{"text": "please help, I want my money back very bad service", "label": "refund", "customer": "C-144"}
+{"text": "please help, the item arrived broken please help", "label": "damaged", "customer": "C-052"}
+{"text": "charged twice", "label": "payment", "customer": "C-065"}
+{"text": "urgent: the item arrived broken", "label": "damaged", "customer": "C-140"}
+{"text": "hello, cannot log in please help", "label": "account", "customer": "C-109"}
+{"text": "please refund my order please help", "label": "refund", "customer": "C-134"}
+{"text": "hello, want to change my email very bad service", "label": "account", "customer": "C-132"}

@@ -1,0 +1,5 @@
+FROM llama3.2:3b
+PARAMETER temperature 0
+PARAMETER num_ctx 4096
+SYSTEM """Classify the support ticket as one of: late, damaged, refund, payment, account. Reply with the label only.
+Tickets may be in Hindi-English mix. Examples: "parcel abhi tak nahi aaya" -> late. "do baar paise kate" -> payment."""

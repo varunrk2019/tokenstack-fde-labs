@@ -1,0 +1,8 @@
+Who will use this day to day, and who handles escalations?
+How many chats come in per day, and what are they about?
+Walk me through the current process. How long does a customer wait?
+Where do the policies and account data live?
+What would success look like in numbers?
+What has gone wrong before, and what is the risk if an answer is wrong?
+Which systems should it integrate with?
+What's the timeline, and are there security or cloud constraints?

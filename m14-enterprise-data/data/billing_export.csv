@@ -1,0 +1,10 @@
+invoice_no,customer,inv_date,amount,currency
+INV-001,Asha Rao,03/11/2026,"1,23,456.00",INR
+INV-002,ravi kumar ,2026-11-05,7999,INR
+INV-003,Meena Iyer,11/12/2026,"₹ 2,499",INR
+INV-004,Arjun Shah,05-11-2026,1299.5,inr
+INV-005,Fatima Khan,2026/11/07,,INR
+INV-006,Vikram Singh,31/11/2026,899,INR
+INV-007,Priya Nair,07/11/2026,"12,345",USD
+INV-008,R. Gupta,08/11/2026,15500,INR
+INV-009,Sneha Das,09/11/2026,-499,INR

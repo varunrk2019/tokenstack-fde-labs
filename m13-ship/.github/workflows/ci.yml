@@ -1,0 +1,17 @@
+name: ci
+on: [pull_request]
+jobs:
+  test-eval-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: start the stand-in model (CI never calls a paid model on every push)
+        run: python3 tests/mock_llm_server.py 8765 &
+      - name: lint, unit tests, eval gate
+        env: { LLM_BASE_URL: "http://localhost:8765/v1", LLM_MODEL: "mock" }
+        run: python3 ci_local.py
+      - name: build image
+        run: docker build -t shopkart-agent:${{ github.sha }} .

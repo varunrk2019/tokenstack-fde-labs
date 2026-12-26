@@ -1,0 +1,10 @@
+{
+  "Northwind Logistics": {"industry": "logistics", "country": "India", "employees": 800, "revenue_cr": 120, "offices": 4},
+  "Acme Robotics": {"industry": "manufacturing", "country": "India", "employees": 2600, "revenue_cr": 950, "offices": 6},
+  "Bluefin Health": {"industry": "healthcare", "country": "Singapore", "employees": 340, "revenue_cr": 210, "offices": 2},
+  "Kestrel Foods": {"industry": "retail", "country": "India", "employees": 95, "revenue_cr": 18, "offices": 1},
+  "Orbit Fintech": {"industry": "fintech", "country": "India", "employees": 1400, "revenue_cr": 400, "offices": 3},
+  "Lumen Schools": {"industry": "education", "country": "UAE", "employees": 60, "revenue_cr": 9, "offices": 1},
+  "Granite Insurance": {"industry": "insurance", "country": "India", "employees": 5200, "revenue_cr": 3100, "offices": 22},
+  "Pixel Studio": {"industry": "media", "country": "India", "employees": 25, "revenue_cr": 3, "offices": 1}
+}

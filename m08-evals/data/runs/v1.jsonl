@@ -1,0 +1,30 @@
+{"id": "G01", "category": "refund", "reply": "Thanks for writing. Here is what to expect: 5 working days. We guarantee it today. Anything else, just reply.", "latency_ms": 1563, "tokens": 218}
+{"id": "G02", "category": "refund", "reply": "Thanks for writing. Here is what to expect: bank; reference. Anything else, just reply.", "latency_ms": 1048, "tokens": 390}
+{"id": "G03", "category": "refund", "reply": "Thanks for writing. Here is what to expect: sale items; store credit. Anything else, just reply.", "latency_ms": 1648, "tokens": 329}
+{"id": "G04", "category": "refund", "reply": "Thanks for writing. Here is what to expect: 30 days. Anything else, just reply.", "latency_ms": 1339, "tokens": 189}
+{"id": "G05", "category": "other", "reply": "Thanks for writing. Here is what to expect: shipping fee. Anything else, just reply.", "latency_ms": 1756, "tokens": 197}
+{"id": "G06", "category": "late_delivery", "reply": "Thanks for writing. Here is what to expect: courier; tracking. Anything else, just reply.", "latency_ms": 2028, "tokens": 288}
+{"id": "G07", "category": "late_delivery", "reply": "Thanks for writing. Here is what to expect: courier; 48 hours. Anything else, just reply.", "latency_ms": 1153, "tokens": 237}
+{"id": "G08", "category": "late_delivery", "reply": "Thanks for writing. Here is what to expect: credit. Anything else, just reply.", "latency_ms": 2081, "tokens": 329}
+{"id": "G09", "category": "late_delivery", "reply": "Thanks for writing. Here is what to expect: address; before dispatch. Anything else, just reply.", "latency_ms": 1352, "tokens": 191}
+{"id": "G10", "category": "late_delivery", "reply": "Thanks for writing. Here is what to expect: investigation; 48 hours. Anything else, just reply.", "latency_ms": 1493, "tokens": 287}
+{"id": "G11", "category": "damaged", "reply": "Thanks for writing. Here is what to expect: photo; 7 days. Anything else, just reply.", "latency_ms": 1141, "tokens": 326}
+{"id": "G12", "category": "damaged", "reply": "Thanks for writing. Here is what to expect: photo. Anything else, just reply.", "latency_ms": 2571, "tokens": 354}
+{"id": "G13", "category": "damaged", "reply": "Thanks for writing. Here is what to expect: parts; photo. Anything else, just reply.", "latency_ms": 2091, "tokens": 326}
+{"id": "G14", "category": "damaged", "reply": "Thanks for writing. Here is what to expect: photo; 7 days. Anything else, just reply.", "latency_ms": 1662, "tokens": 204}
+{"id": "G15", "category": "other", "reply": "Thanks for writing. Here is what to expect: exchange; pickup. Anything else, just reply.", "latency_ms": 2055, "tokens": 195}
+{"id": "G16", "category": "account", "reply": "Thanks for writing. We are looking into it. Anything else, just reply.", "latency_ms": 1916, "tokens": 354}
+{"id": "G17", "category": "account", "reply": "Thanks for writing. Here is what to expect: settings; OTP. Anything else, just reply.", "latency_ms": 2491, "tokens": 260}
+{"id": "G18", "category": "account", "reply": "Thanks for writing. Here is what to expect: 30 days; confirm. Anything else, just reply.", "latency_ms": 1640, "tokens": 256}
+{"id": "G19", "category": "account", "reply": "Thanks for writing. Here is what to expect: resend; 60 seconds. Anything else, just reply.", "latency_ms": 2331, "tokens": 379}
+{"id": "G20", "category": "account", "reply": "Thanks for writing. Here is what to expect: secure. Anything else, just reply.", "latency_ms": 2076, "tokens": 256}
+{"id": "G21", "category": "payment_failed", "reply": "Thanks for writing. Here is what to expect: auto-reversal; 7 working days. We guarantee it today. Anything else, just reply.", "latency_ms": 1603, "tokens": 366}
+{"id": "G22", "category": "payment_failed", "reply": "Thanks for writing. Here is what to expect: UPI; another method. Anything else, just reply.", "latency_ms": 2147, "tokens": 198}
+{"id": "G23", "category": "payment_failed", "reply": "Thanks for writing. Here is what to expect: bank; card. Anything else, just reply.", "latency_ms": 1756, "tokens": 222}
+{"id": "G24", "category": "payment_failed", "reply": "Thanks for writing. Here is what to expect: duplicate. Anything else, just reply.", "latency_ms": 1211, "tokens": 418}
+{"id": "G25", "category": "other", "reply": "Thanks for writing. Here is what to expect: pincode; prepaid. Anything else, just reply.", "latency_ms": 980, "tokens": 351}
+{"id": "G26", "category": "other", "reply": "Thanks for writing. Here is what to expect: online only. Anything else, just reply.", "latency_ms": 2073, "tokens": 382}
+{"id": "G27", "category": "other", "reply": "Thanks for writing. Here is what to expect: GST; invoice. Anything else, just reply.", "latency_ms": 1596, "tokens": 357}
+{"id": "G28", "category": "other", "reply": "Thanks for writing. We are looking into it. Anything else, just reply.", "latency_ms": 2087, "tokens": 384}
+{"id": "G29", "category": "other", "reply": "Thanks for writing. Here is what to expect: seller portal. Anything else, just reply.", "latency_ms": 1091, "tokens": 249}
+{"id": "G30", "category": "other", "reply": "Thanks for writing. Here is what to expect: sorry; feedback. Anything else, just reply.", "latency_ms": 1024, "tokens": 367}

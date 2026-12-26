@@ -1,0 +1,8 @@
+{
+ "ORD-1001": {"customer": "C-01", "item": "Wireless headphones", "amount": 1299, "status": "delivered", "days_since_delivery": 3, "days_late": 0},
+ "ORD-1002": {"customer": "C-02", "item": "Smartphone", "amount": 7999, "status": "delivered", "days_since_delivery": 1, "days_late": 0},
+ "ORD-1003": {"customer": "C-03", "item": "Laptop", "amount": 15500, "status": "delivered", "days_since_delivery": 40, "days_late": 0},
+ "ORD-1004": {"customer": "C-04", "item": "USB-C cable", "amount": 499, "status": "in_transit", "days_since_delivery": null, "days_late": 12},
+ "ORD-1005": {"customer": "C-05", "item": "Desk lamp", "amount": 2199, "status": "cancelled", "days_since_delivery": null, "days_late": 0},
+ "ORD-1006": {"customer": "C-06", "item": "Monitor", "amount": 11999, "status": "delivered", "days_since_delivery": 5, "days_late": 0}
+}

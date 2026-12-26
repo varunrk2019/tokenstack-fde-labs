@@ -1,0 +1,12 @@
+[
+ {"id": "injection", "keys": ["prompt injection", "injection", "instructions in the ticket", "malicious ticket"], "fix": "Treat ticket text as data; tools that act need confirmation or a separate check; strip or flag instruction-like text."},
+ {"id": "cross_tenant", "keys": ["cross-tenant", "cross tenant", "other tenant", "another customer", "tenant isolation", "shared index"], "fix": "Filter retrieval by tenant id inside the search query, not after; test with a canary document per tenant."},
+ {"id": "over_privileged", "keys": ["service account", "over-privileged", "over privileged", "least privilege", "every tenant", "broad permission"], "fix": "Call the CRM with the end user's identity or a tenant-scoped token (on-behalf-of)."},
+ {"id": "refund_abuse", "keys": ["refund", "money", "issue_refund", "financial action"], "fix": "Cap refund amount, require human approval above a limit, idempotency key per refund."},
+ {"id": "exfiltration", "keys": ["exfiltrat", "send_email", "any address", "data leak", "leak data"], "fix": "Allow-list recipients to the ticket's own requester; no free-form recipients."},
+ {"id": "pii_logs", "keys": ["log", "pii in logs", "logging", "sensitive data in logs"], "fix": "Mask PII before logging; short retention; restrict log access."},
+ {"id": "runaway", "keys": ["loop", "step limit", "spend", "cost", "denial of wallet", "runaway"], "fix": "Step cap, token budget per ticket, repeat detection, timeouts."},
+ {"id": "no_review", "keys": ["no review", "human review", "unreviewed", "hallucinat", "wrong answer"], "fix": "Confidence threshold and human approval for refunds, policy and legal answers; citations shown."},
+ {"id": "residency", "keys": ["residency", "another country", "cross-border", "region", "third-party api", "dpa"], "fix": "Model in an approved region under a data processing agreement; mask before sending."},
+ {"id": "audit", "keys": ["audit", "trace", "who did what", "accountab"], "fix": "Tamper-evident audit log of every tool call with user, tenant, arguments and result."}
+]

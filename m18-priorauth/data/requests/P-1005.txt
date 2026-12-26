@@ -1,0 +1,9 @@
+City Spine Clinic, prior authorisation request
+Date: 2026-12-14
+Patient ID: P-1005
+Requested procedure: MRI lumbar spine without contrast, CPT 72148
+Diagnosis: ICD-10 M54.17
+Conservative therapy: not documented.
+Red flags: suspected cauda equina
+Previous lumbar MRI: none
+Requesting clinician: Dr. A. Example

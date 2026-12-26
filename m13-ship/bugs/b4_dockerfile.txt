@@ -1,0 +1,6 @@
+FROM python:latest
+WORKDIR /app
+COPY . .
+RUN pip install -r requirements.txt
+ENV LLM_API_KEY=sk-live-abc123
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]

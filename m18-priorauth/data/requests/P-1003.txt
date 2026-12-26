@@ -1,0 +1,9 @@
+City Spine Clinic, prior authorisation request
+Date: 2026-12-14
+Patient ID: P-1003
+Requested procedure: MRI lumbar spine without contrast, CPT 72148
+Diagnosis: ICD-10 M54.16
+Conservative therapy: physiotherapy and NSAIDs for 3 weeks without improvement.
+Red flags: none
+Previous lumbar MRI: none
+Requesting clinician: Dr. A. Example

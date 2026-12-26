@@ -1,0 +1,13 @@
+[project]
+name = "m04-hybrid-search"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["openai>=1.40", "httpx>=0.27", "numpy>=1.26", "qdrant-client>=1.12"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []
+py-modules = []

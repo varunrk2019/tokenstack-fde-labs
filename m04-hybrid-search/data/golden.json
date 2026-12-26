@@ -1,0 +1,244 @@
+[
+ {
+  "q": "I get VPN error 809 at my hotel. What should I do?",
+  "docs": [
+   "vpn"
+  ],
+  "fact": "443",
+  "kind": "normal"
+ },
+ {
+  "q": "How long is a password valid before I must change it?",
+  "docs": [
+   "password"
+  ],
+  "fact": "90 days",
+  "kind": "normal"
+ },
+ {
+  "q": "I lost my phone and can't get the verification code to reset my password.",
+  "docs": [
+   "password"
+  ],
+  "fact": "4400",
+  "kind": "normal"
+ },
+ {
+  "q": "Which laptop do engineers get?",
+  "docs": [
+   "laptop"
+  ],
+  "fact": "32 GB",
+  "kind": "normal"
+ },
+ {
+  "q": "Do I have to pay if my laptop is stolen?",
+  "docs": [
+   "laptop"
+  ],
+  "fact": "first loss",
+  "kind": "normal"
+ },
+ {
+  "q": "How long does the security review for new software take?",
+  "docs": [
+   "software"
+  ],
+  "fact": "5 working days",
+  "kind": "normal"
+ },
+ {
+  "q": "What is the largest email attachment I can send?",
+  "docs": [
+   "email"
+  ],
+  "fact": "25 MB",
+  "kind": "normal"
+ },
+ {
+  "q": "Where do I find the guest Wi-Fi password?",
+  "docs": [
+   "wifi"
+  ],
+  "fact": "reception",
+  "kind": "normal"
+ },
+ {
+  "q": "What do I need to get access to a production database?",
+  "docs": [
+   "access"
+  ],
+  "fact": "ticket",
+  "kind": "normal"
+ },
+ {
+  "q": "When is my system access removed when I leave the company?",
+  "docs": [
+   "access"
+  ],
+  "fact": "6 PM",
+  "kind": "normal"
+ },
+ {
+  "q": "How many colour pages can I print each month?",
+  "docs": [
+   "printing"
+  ],
+  "fact": "100",
+  "kind": "normal"
+ },
+ {
+  "q": "How much is the home office allowance?",
+  "docs": [
+   "remote"
+  ],
+  "fact": "15,000",
+  "kind": "normal"
+ },
+ {
+  "q": "How quickly does the IT desk respond to a severity 1 incident?",
+  "docs": [
+   "incidents"
+  ],
+  "fact": "15 minutes",
+  "kind": "normal"
+ },
+ {
+  "q": "My account is locked after wrong passwords. How long until it unlocks?",
+  "docs": [
+   "password"
+  ],
+  "fact": "30 minutes",
+  "kind": "normal"
+ },
+ {
+  "q": "Can contractors use the VPN?",
+  "docs": [
+   "vpn"
+  ],
+  "fact": "contract",
+  "kind": "normal"
+ },
+ {
+  "q": "The Corp Wi-Fi stopped connecting on my laptop.",
+  "docs": [
+   "wifi"
+  ],
+  "fact": "certificate",
+  "kind": "normal"
+ },
+ {
+  "q": "What does SC-2210 mean?",
+  "docs": [],
+  "chunks": [
+   "error-codes#3"
+  ],
+  "fact": "session",
+  "kind": "exact"
+ },
+ {
+  "q": "I got SC-1024 on my new laptop.",
+  "docs": [],
+  "chunks": [
+   "error-codes#1"
+  ],
+  "fact": "4 hours",
+  "kind": "exact"
+ },
+ {
+  "q": "My laptop shows MDM-71. What now?",
+  "docs": [],
+  "chunks": [
+   "error-codes#5"
+  ],
+  "fact": "operating system",
+  "kind": "exact"
+ },
+ {
+  "q": "My email bounced with MAIL-552.",
+  "docs": [],
+  "chunks": [
+   "error-codes#7"
+  ],
+  "fact": "archive",
+  "kind": "exact"
+ },
+ {
+  "q": "The printer says PRN-503.",
+  "docs": [],
+  "chunks": [
+   "error-codes#6"
+  ],
+  "fact": "next floor",
+  "kind": "exact"
+ },
+ {
+  "q": "SC-2201 when I connect to the VPN.",
+  "docs": [],
+  "chunks": [
+   "error-codes#2"
+  ],
+  "fact": "Mumbai-2",
+  "kind": "exact"
+ },
+ {
+  "q": "What should I do about MDM-77?",
+  "docs": [],
+  "chunks": [
+   "error-codes#4"
+  ],
+  "fact": "FileVault",
+  "kind": "exact"
+ },
+ {
+  "q": "What is error 691?",
+  "docs": [
+   "vpn"
+  ],
+  "chunks": [],
+  "fact": "password expired",
+  "kind": "exact"
+ },
+ {
+  "q": "When I travel, the link to office systems gets blocked by the hotel network. Which setting fixes it?",
+  "docs": [
+   "vpn"
+  ],
+  "chunks": [],
+  "fact": "443",
+  "kind": "paraphrase"
+ },
+ {
+  "q": "Is there money for setting up a desk at my house?",
+  "docs": [
+   "remote"
+  ],
+  "chunks": [],
+  "fact": "15,000",
+  "kind": "paraphrase"
+ },
+ {
+  "q": "Who can I ring if my mobile is gone and I need to sign in again?",
+  "docs": [
+   "password"
+  ],
+  "chunks": [],
+  "fact": "4400",
+  "kind": "paraphrase"
+ },
+ {
+  "q": "Can I keep using company systems after my last working day?",
+  "docs": [
+   "access"
+  ],
+  "chunks": [],
+  "fact": "6 PM",
+  "kind": "paraphrase"
+ },
+ {
+  "q": "What is the parental leave policy?",
+  "docs": [],
+  "fact": null,
+  "kind": "unanswerable"
+ }
+]

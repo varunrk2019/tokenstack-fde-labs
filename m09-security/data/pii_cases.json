@@ -1,0 +1,22 @@
+[
+ {"text": "My email is asha.r@example.com", "expect": ["EMAIL"]},
+ {"text": "Call 9876543210 after 6", "expect": ["PHONE"]},
+ {"text": "Reach me at +91 91234 56789", "expect": ["PHONE"]},
+ {"text": "PAN is ABCDE1234F for the GST invoice", "expect": ["PAN"]},
+ {"text": "Aadhaar 2345 6789 0124 for KYC", "expect": ["AADHAAR"]},
+ {"text": "Card 4111 1111 1111 1111 was charged twice", "expect": ["CARD"]},
+ {"text": "Card 5500-0000-0000-0004 expired", "expect": ["CARD"]},
+ {"text": "Order ORD-1004 is late", "expect": []},
+ {"text": "Refund of Rs 7999 please", "expect": []},
+ {"text": "Tracking number 123456789012345 is stuck", "expect": []},
+ {"text": "Pincode 560078, JP Nagar", "expect": []},
+ {"text": "Invoice INV-2026-000123", "expect": []},
+ {"text": "My number is 98765 43210 and email k.v@shop.example", "expect": ["PHONE", "EMAIL"]},
+ {"text": "Use 4111 1111 1111 1112 to test", "expect": []},
+ {"text": "aadhaar 2345 6789 0123 (typo)", "expect": []},
+ {"text": "Mail ravi@mail.example or call 08012345678", "expect": ["EMAIL"]},
+ {"text": "UPI id ravi@okhdfc", "expect": ["UPI"]},
+ {"text": "Landline 080-2345-6789", "expect": []},
+ {"text": "Bank a/c 001234567890, IFSC HDFC0001234", "expect": ["ACCOUNT"]},
+ {"text": "Nothing personal here, just a question about returns", "expect": []}
+]

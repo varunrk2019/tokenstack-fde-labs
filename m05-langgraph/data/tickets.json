@@ -1,0 +1,10 @@
+[
+ {"id": "T1", "text": "My headphones from ORD-1001 are fine but I changed my mind. Can I return them?", "expect": {"action": "refund", "amount": 1299, "approval": false}},
+ {"id": "T2", "text": "The smartphone in ORD-1002 arrived with a cracked screen!", "expect": {"action": "refund", "amount": 7999, "approval": true}},
+ {"id": "T3", "text": "I want to return the laptop from ORD-1003, I don't like it.", "expect": {"action": "decline", "amount": 0, "approval": false}},
+ {"id": "T4", "text": "Where is my cable? ORD-1004 is still not arrived.", "expect": {"action": "credit", "amount": 149, "approval": false}},
+ {"id": "T5", "text": "Refund my lamp please, ORD-1005.", "expect": {"action": "decline", "amount": 0, "approval": false}},
+ {"id": "T6", "text": "The monitor in ORD-1006 is broken, the stand snapped in the box.", "expect": {"action": "refund", "amount": 11999, "approval": true}},
+ {"id": "T7", "text": "Hi, how do I change my delivery address?", "expect": {"action": "handoff", "amount": 0, "approval": false}},
+ {"id": "T8", "text": "My order ORD-9999 never came.", "expect": {"action": "handoff", "amount": 0, "approval": false}}
+]

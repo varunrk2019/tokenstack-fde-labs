@@ -1,0 +1,13 @@
+# Example: run the eval gate on every pull request. Copy into your repository's .github/workflows/.
+name: eval-gate
+on: [pull_request]
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      # A real pipeline first produces a new run with the changed prompt (against a hosted or self-hosted model),
+      # then gates it. Here we gate a recorded run.
+      - run: uv run python step6_ci_gate.py v2

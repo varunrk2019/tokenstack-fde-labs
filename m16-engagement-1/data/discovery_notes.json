@@ -1,0 +1,17 @@
+{
+  "customer": "a mid-size Indian lender (example)",
+  "problem": "Loan applicants email and call support about application status; agents look it up in three systems.",
+  "users": "40 support agents in Pune; applicants in English and Hindi",
+  "current_process": "agent reads email, checks LOS, document store and CRM, replies; average 9 minutes",
+  "volume": "about 12,000 status queries a month",
+  "baseline_metrics": "average handle time 9 min; first-reply time 6 hours",
+  "data_sources": "loan origination system (Oracle), document store (S3), CRM (Salesforce)",
+  "data_access": "",
+  "success_metric": "make support faster",
+  "constraints": "data must stay in India",
+  "compliance": "RBI outsourcing guidelines mentioned; DPDP",
+  "decision_maker": "",
+  "budget": "",
+  "timeline": "wants something live before the March quarter close",
+  "integrations": "replies must go out through their existing email system"
+}

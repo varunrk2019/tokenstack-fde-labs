@@ -1,0 +1,13 @@
+{
+ "access":      {"team": "security", "audience": "all"},
+ "email":       {"team": "workplace", "audience": "all"},
+ "error-codes": {"team": "it-desk", "audience": "all"},
+ "incidents":   {"team": "it-desk", "audience": "staff"},
+ "laptop":      {"team": "it-desk", "audience": "staff"},
+ "password":    {"team": "security", "audience": "all"},
+ "printing":    {"team": "workplace", "audience": "all"},
+ "remote":      {"team": "hr", "audience": "staff"},
+ "software":    {"team": "security", "audience": "staff"},
+ "vpn":         {"team": "it-desk", "audience": "all"},
+ "wifi":        {"team": "workplace", "audience": "all"}
+}

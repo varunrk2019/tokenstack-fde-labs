@@ -1,0 +1,11 @@
+id,name,email,company,title,source,message
+L01,Asha Menon,asha@northwind.example,Northwind Logistics,VP Operations,webinar,"We run 4 warehouses and our invoice matching is manual. Looking to buy something this quarter, budget approved."
+L02,Rohit Shah,rohit.shah@freemail.example,Pixel Studio,Founder,website,"Just exploring what AI can do for a small studio. No timeline."
+L03,Meera Iyer,meera@acmerobotics.example,Acme Robotics,Head of Procurement,referral,"Our CFO asked for a demo next week. We need to replace our current vendor before March renewal."
+L04,Dev Kapoor,dev@orbitfintech.example,Orbit Fintech,Software Engineer,docs,"Your API returns 500 when I upload a PDF over 10MB. Please fix."
+L05,Win Big,winner@prizes.example,Prizes Now,CEO,website,"CONGRATULATIONS you have been selected!!! click here to claim crypto"
+L06,Sara Tan,sara@bluefinhealth.example,Bluefin Health,Director of IT,webinar,"Interested in pricing for 300 seats. Comparing two vendors, decision in 6 weeks."
+L07,Kiran Rao,kiran@kestrelfoods.example,Kestrel Foods,Store Manager,website,"Can you send me a brochure? Maybe next year."
+L08,Anil Gupta,anil@granite-ins.example,Granite Insurance,Chief Data Officer,event,"We want a pilot for claims triage. Security review must pass first. Budget is set aside for Q1."
+L09,Fatima Noor,fatima@lumenschools.example,Lumen Schools,Principal,website,"Do you offer discounts for schools? Curious about costs."
+L10,Asha Menon,asha.menon@northwind.example,Northwind Logistics,VP Operations,event,"Following up on my earlier request about invoice matching."

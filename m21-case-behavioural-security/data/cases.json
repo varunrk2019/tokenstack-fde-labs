@@ -1,0 +1,149 @@
+[
+ {
+  "id": "support",
+  "title": "Support agent for a bank's credit card team",
+  "opening": "Our call centre is overloaded. We want an AI agent to answer customers. How fast can you do it?",
+  "facts": {
+   "users": [
+    "users",
+    "who uses",
+    "who will use",
+    "customer",
+    "agent"
+   ],
+   "users_a": "Retail card customers on chat; 200 human agents handle escalations.",
+   "volume": [
+    "how many",
+    "volume",
+    "per day",
+    "per month"
+   ],
+   "volume_a": "About 9,000 chats a day; 60% are balance, due date, card block or reward points.",
+   "today": [
+    "today",
+    "current",
+    "now",
+    "process",
+    "how long"
+   ],
+   "today_a": "Average wait is 11 minutes. A canned FAQ bot answers 15% of chats.",
+   "data": [
+    "data",
+    "knowledge",
+    "faq",
+    "policy",
+    "where"
+   ],
+   "data_a": "Policy PDFs, an FAQ in Confluence, and account data behind core banking APIs.",
+   "success": [
+    "success",
+    "measure",
+    "metric",
+    "goal",
+    "good look"
+   ],
+   "success_a": "Contain 40% of chats with customer satisfaction no lower than today.",
+   "risk": [
+    "risk",
+    "wrong",
+    "mistake",
+    "regulat",
+    "error",
+    "complaint"
+   ],
+   "risk_a": "Regulators fine wrong fee information. Card blocks must be confirmed by OTP.",
+   "integration": [
+    "integrat",
+    "system",
+    "api",
+    "crm",
+    "tool"
+   ],
+   "integration_a": "Chat runs on Genesys. Card block and balance are internal REST APIs.",
+   "constraints": [
+    "budget",
+    "timeline",
+    "deadline",
+    "when",
+    "security",
+    "cloud",
+    "pii"
+   ],
+   "constraints_a": "No customer PII may leave India. Go-live target is next quarter."
+  },
+  "hint": "Start with read-only intents and handoff; actions like card block behind OTP; eval set of real chats; PII stays in-region."
+ },
+ {
+  "id": "returns",
+  "title": "Damaged-item returns for an online furniture shop",
+  "opening": "Returns are eating our margin. We want an AI agent that handles them end to end. When can we switch it on?",
+  "facts": {
+   "users": [
+    "users",
+    "who uses",
+    "who will use",
+    "customer",
+    "staff"
+   ],
+   "users_a": "Shoppers raise returns in the app; 14 returns staff decide each one.",
+   "volume": [
+    "how many",
+    "volume",
+    "per day",
+    "per week",
+    "per month"
+   ],
+   "volume_a": "About 2,400 returns a month; roughly half say the item arrived damaged.",
+   "today": [
+    "today",
+    "current",
+    "now",
+    "process",
+    "how long"
+   ],
+   "today_a": "Staff read the note, open the photos, check the order and reply. It takes 3 days on average.",
+   "data": [
+    "data",
+    "photo",
+    "policy",
+    "history",
+    "where"
+   ],
+   "data_a": "A 4-page returns policy, two years of past decisions, and customer photos in cloud storage.",
+   "success": [
+    "success",
+    "measure",
+    "metric",
+    "goal",
+    "good look"
+   ],
+   "success_a": "Same-day answers on simple cases, with wrong refunds under 2%.",
+   "risk": [
+    "risk",
+    "wrong",
+    "mistake",
+    "fraud",
+    "error"
+   ],
+   "risk_a": "Some shoppers send old photos. Any refund above Rs 10,000 needs a person.",
+   "integration": [
+    "integrat",
+    "system",
+    "api",
+    "erp",
+    "tool"
+   ],
+   "integration_a": "Orders are in the ERP, payments go through a gateway API, and pickups are booked with a courier.",
+   "constraints": [
+    "budget",
+    "timeline",
+    "deadline",
+    "when",
+    "security",
+    "cloud"
+   ],
+   "constraints_a": "It has to be ready before the festival sale in 10 weeks, on a small fixed budget."
+  },
+  "hint": "Draft the decision with its reason and let staff approve; auto-approve only small, clear cases once the numbers hold; refunds go through a capped tool."
+ }
+]
