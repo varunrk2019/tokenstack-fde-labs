@@ -4,6 +4,8 @@
 
 Everything runs on your own laptop with a free local model. You don't need an API key.
 
+Looking for the **AI engineering** course? Its one-page PDF summaries are in [ai-engineering-notes](ai-engineering-notes).
+
 ## Read this first: what was tested
 
 - **The labs were run only against a stand-in for the AI model, not a real one.** The stand-in (`tests/mock_llm_server.py`) answers by simple rules. It proves that the code runs. It says nothing about how well a real model answers.
