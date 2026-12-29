@@ -19,13 +19,13 @@ pip install -r requirements.txt
 | Problem | Budget | What it tests |
 |---|---|---|
 | p1_rate_limit | 20 min | A token bucket per customer: state, time, edge cases |
-| p2_api | 30 min | FastAPI: cursor pagination and idempotent POST with an Idempotency-Key header |
-| p3_sql | 25 min | Joins, GROUP BY, ROW_NUMBER, running totals, NOT IN |
+| p2_api | 30 min | FastAPI: cursor pagination and idempotent POST with an Idempotency-Key header, also when two retries arrive at the same moment |
+| p3_sql | 25 min | Joins, GROUP BY, ROW_NUMBER, running totals (also when two orders share a date), NOT IN |
 | p4_extend | 25 min | Add GST per line (0, 5, 18, 40%, India's rates since Sept 2025) without breaking old behaviour |
 | p5_debug | 20 min | Three planted bugs in a log parser (string slicing, p95 rank, an off-by-one comparison) |
 | p6_review | 20 min | AI-written batching code that drops the last batch and makes empty ones |
 
-`python3 run_round.py --solutions` runs the tests against the reference solutions. It should print 24/24. That proves the tests themselves are right.
+`python3 run_round.py --solutions` runs the tests against the reference solutions. It should print 26/26. That proves the tests themselves are right.
 
 ## What interviewers look for (from published candidate reports; not any company's official rubric)
 - You ask one or two questions about the spec before coding (for p1: is time in seconds? per customer or global?).

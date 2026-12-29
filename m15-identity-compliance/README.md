@@ -16,9 +16,9 @@ bash tests/run_all.sh          # or run each step below
 | Step | Run | You should see |
 |---|---|---|
 | 1 SSO tokens | `python3 step1_sso.py` | 1 token accepted; expired, wrong-app, forged and wrong-issuer tokens rejected |
-| 2 Roles | `python3 step2_rbac.py` | a yes/no matrix; the admin can't approve refunds; the EU user can't read an Indian order |
+| 2 Roles | `python3 step2_rbac.py` | a yes/no matrix; the admin can't approve refunds; the EU user can't read an Indian order; Ravi can approve Meena's request but not one Ravi made |
 | 3 Acting on behalf | `python3 step3_delegation.py` | a 120-second token for one tool; a second tool refused; expired after 5 minutes |
-| 4 Audit log | `python3 step4_audit.py` | 4 entries intact, then tampering detected at entry 2 |
+| 4 Audit log | `python3 step4_audit.py` | 4 entries intact, then the edit found at entry 2, then at entry 3 once entry 2's hash is recomputed; a deleted last entry found only with the kept hash |
 | 5 Erasure | `python3 step5_erasure.py` | the customer removed from 6 stores, including the golden set and cache |
 | 6 Consent and residency | `python3 step6_consent_residency.py` | no consent, no processing; the US model never picked for Indian data |
 | 7 Controls map | `python3 step7_controls.py` | SOC 2, HIPAA and DPDP items mapped to steps and evidence |

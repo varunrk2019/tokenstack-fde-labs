@@ -17,6 +17,7 @@ python3 data/_generate.py          # already done; rebuilds shop.db and the mess
 |---|---|---|
 | 1 Messy files | `python3 step1_messy_files.py` | 5 clean rows, 4 quarantined with reasons; '1,23,456.00' read as 123456.0 |
 | 2 Text to SQL | `python3 step2_text_to_sql.py` | 5 of 6 right; the DELETE blocked; 'Bangalore' returning NULL |
+| 2b Table guard | `python3 step2b_table_guard.py` | six queries for a hidden salaries table pass the text check; the database refuses all six |
 | 3 Legacy systems | `python3 step3_legacy.py` | a fixed-width mainframe line and a SOAP reply turned into clean JSON |
 | 4 CDC | `python3 step4_cdc.py` | 612 re-embeddings instead of 120,000; the deleted document gone |
 | 5 Entity matching | `python3 step5_entity_match.py` | right, wrong and missed matches at 3 thresholds; Gupta vs Gupte |
@@ -27,7 +28,7 @@ With a real model in step 2, results vary; run it 3 times and note which questio
 
 **Checkpoint questions:**
 1. Step 1: what do you ask the customer before loading anything? (Date format, currency rules, what negatives mean, who owns fixes.)
-2. Step 2: three layers stop a DELETE. Which one still works if the other two have a bug? (The read-only connection.)
+2. Step 2: three layers stop a DELETE. Which one still works if the other two have a bug? (The read-only connection.) And if a query names a table you meant to hide? (Only the rights of the database user stop it; see step 2b.)
 3. Step 6: why filter before ranking, not after? (Filtering after can leave too few results, or none; and the model must never see a forbidden document.)
 
 ## Bugs to find (`python3 bugs/check_bugs.py`, all 4 FAIL until fixed)

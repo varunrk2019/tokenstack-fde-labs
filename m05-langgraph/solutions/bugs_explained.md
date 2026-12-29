@@ -6,4 +6,4 @@
 
 **b3_side_effect.** On resume, LangGraph runs the interrupted node again from its first line. The payment before `interrupt()` ran once at the pause and once at the resume: Rs 7,999 paid twice. Fix: pay only after the approval, ideally in a separate node, and give the payment an idempotency key so any retry or replay is harmless.
 
-**b4_thread.** The thread id is the key for all saved state. With one shared id, customer C-06's ticket resumes customer C-02's paused refund. Fix: one thread per conversation, for example `f"{customer_id}:{ticket_id}"`, and check the signed-in user owns the thread before resuming it.
+**b4_thread.** The thread id is the key for all saved state. With one shared id, customer C-06's ticket resumes customer C-02's paused refund. Fix: one thread per conversation, for example `f"{customer_id}:{ticket_id}"`, and check the signed-in user owns the thread before continuing their conversation. Owning a thread is not permission to approve: the customer owns it too. See `approvals.py` for the approver's checks (role, not the requester, name taken from the sign-in).

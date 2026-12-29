@@ -1,7 +1,7 @@
 """Step 7. Evaluate the agent on all tickets: final action, amount, approval, and the path it took."""
 import json, os
 from langgraph.checkpoint.memory import MemorySaver
-from langgraph.types import Command
+from approvals import checked_answer
 from graph import build_graph
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -12,11 +12,11 @@ rows, passed = [], 0
 for t in TICKETS:
     cfg = {"configurable": {"thread_id": f"eval-{t['id']}"}}
     path = []
-    for upd in app.stream({"ticket": t["text"], "log": []}, cfg, stream_mode="updates"):
+    for upd in app.stream({"ticket": t["text"], "customer_id": f"customer-{t['id']}", "log": []}, cfg, stream_mode="updates"):
         path += [k for k in upd if not k.startswith("__")]
     paused = bool(app.get_state(cfg).next)
     if paused:                                            # the eval plays the human: approve everything
-        for upd in app.stream(Command(resume={"approved": True, "by": "eval"}), cfg, stream_mode="updates"):
+        for upd in app.stream(checked_answer(app, cfg, {"id": "eval", "roles": ["refund_approver"]}, True), cfg, stream_mode="updates"):
             path += [k for k in upd if not k.startswith("__")]
     d = app.get_state(cfg).values["decision"]
     e = t["expect"]

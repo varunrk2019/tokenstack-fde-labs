@@ -33,7 +33,8 @@ ollama pull qwen2.5:3b     # if not already there; qwen2.5:7b follows tool calls
 3. **step3_supervisor**: supervisor picks orders, policy, writer, then FINISH; code checks every choice and stops at 6 turns.
    Checkpoint: count the model calls. Explain when a supervisor is worth that cost.
 4. **step4_hitl**: T2 (Rs 7,999) pauses; the lead approves; T6 (Rs 11,999) is refused.
-   Checkpoint: "refunds issued so far: []" at the pause, one refund after approval, none for T6.
+   `approvals.py` decides who may answer: a customer, a clerk without the role, and a lead asking for their own refund are all refused.
+   Checkpoint: "refunds issued so far: []" at the pause and after the three refusals, one refund after approval, none for T6.
 5. **step5_persistence**: pause, "restart", resume from SQLite; then fork from the checkpoint before `decide`.
    Checkpoint: the fork prints "duplicate ignored". Explain why that is good news.
 6. **step6_parallel**: 8 tickets triaged in parallel with `Send`, results streamed.

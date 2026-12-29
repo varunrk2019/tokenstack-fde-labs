@@ -1,7 +1,7 @@
 """Step 5. Checkpoints on disk: resume after a restart, and 'time travel' to re-run from an earlier step."""
 import os, sqlite3
 from langgraph.checkpoint.sqlite import SqliteSaver
-from langgraph.types import Command
+from approvals import approve, open_ticket
 from graph import build_graph
 
 DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "checkpoints.db")
@@ -12,7 +12,7 @@ cfg = {"configurable": {"thread_id": "ticket-T6"}}
 # Process 1: starts the ticket, pauses for approval, then "crashes" (we close everything)
 conn = sqlite3.connect(DB, check_same_thread=False)
 app = build_graph(SqliteSaver(conn))
-app.invoke({"ticket": "The monitor in ORD-1006 is broken, the stand snapped in the box.", "log": []}, cfg)
+open_ticket(app, cfg, {"id": "C-06", "roles": []}, "The monitor in ORD-1006 is broken, the stand snapped in the box.")
 print("Process 1 paused before:", app.get_state(cfg).next, "- now the server restarts")
 conn.close(); del app
 
@@ -20,7 +20,7 @@ conn.close(); del app
 conn = sqlite3.connect(DB, check_same_thread=False)
 app = build_graph(SqliteSaver(conn))
 print("Process 2 sees the thread still waiting at:", app.get_state(cfg).next)
-out = app.invoke(Command(resume={"approved": True, "by": "lead-ravi"}), cfg)
+out = approve(app, cfg, {"id": "lead-ravi", "roles": ["refund_approver"]}, True)
 print("Resumed and finished:", out["log"][-3:])
 
 # Time travel: every step was saved. Go back to the checkpoint after 'lookup' and change the issue.

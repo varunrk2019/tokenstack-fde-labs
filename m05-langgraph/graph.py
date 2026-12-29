@@ -11,6 +11,7 @@ import support
 
 class Ticket(TypedDict, total=False):
     ticket: str
+    customer_id: str                         # who asked, from the sign-in; approvals.py compares it with the approver
     order_id: Optional[str]
     issue: str
     order: Optional[dict]
@@ -48,7 +49,8 @@ def decide(s):
 
 
 def approval(s):
-    """Pauses the graph. Whatever the human sends back with Command(resume=...) becomes `answer`.
+    """Pauses the graph. Whatever comes back with Command(resume=...) becomes `answer`, and this node believes it.
+    So only approvals.py may resume it, after checking who is answering.
     Keep side effects AFTER interrupt(): on resume, this node runs again from its first line."""
     d = s["decision"]
     answer = interrupt({"question": f"Approve {d['action']} of Rs {d['amount']} for {s['order_id']}?", "reason": d["reason"]})

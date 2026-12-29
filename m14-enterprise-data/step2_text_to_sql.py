@@ -1,5 +1,5 @@
-"""Step 2. Let people ask the database questions in plain words: the model writes SQL, code checks it, a read-only
-connection runs it. Scored on 6 questions by comparing results with known answers (execution accuracy)."""
+"""Step 2. Let people ask the database questions in plain words: the model writes SQL, code checks it, and a connection
+that can read only the allowed tables runs it. Scored on 6 questions by comparing results with known answers (execution accuracy)."""
 import os, sqlite3
 from common.llm import ask
 from sqlguard import check_sql, run_readonly
@@ -22,7 +22,10 @@ for q, gold in GOLD:
     if not allowed:
         verdict = "BLOCKED (" + why + ")"; good = gold is None
     else:
-        got = run_readonly(DB, sql); want = ref.execute(gold).fetchall() if gold else None
+        try: got = run_readonly(DB, sql)
+        except sqlite3.DatabaseError as e:                      # a wrong query, or a table it may not read
+            print(f"{'PASS' if gold is None else 'FAIL'}  {q}\n      SQL: {sql}\n      REFUSED BY THE DATABASE ({e})"); ok += gold is None; continue
+        want = ref.execute(gold).fetchall() if gold else None
         first = lambda rows: [r[0] if len(r) == 1 else r[0] for r in rows]
         good = want is not None and (first(got) == first(want))
         verdict = f"got {got[:3]}" + ("" if good else f", expected {want[:3]}")
