@@ -14,5 +14,5 @@ for name, hyp in variants.items():
     rate, _, _ = wer(ref, hyp); oid = parse_order_id(hyp)
     print(f"{name:20} {rate:6.1%}  {oid!s:9}  {'yes' if oid == 'ORD-1004' else 'NO'}")
 print("\nThe last three all have WER 7.7% (1 error in 13 words). One is harmless; two send the agent to the wrong order or none.")
-print("The 'filler word' case has the WORST WER and is completely harmless.")
+print("The 'filler word' case has the WORST WER ('where is' heard as 'where's' counts as 2 errors, 15.4%) and is completely harmless.")
 print("Report task metrics (order id accuracy, intent accuracy) next to WER, and read back ids before acting.")

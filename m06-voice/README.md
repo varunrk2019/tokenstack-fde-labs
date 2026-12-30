@@ -1,6 +1,6 @@
 # Lab 6: Voice agents (speech to text, model, text to speech)
 
-**What you build.** ShopKart's phone line: real recordings of callers (made with a text-to-speech voice, so you can use them freely), voice activity detection written from scratch, an end-of-turn rule, speech to text with Whisper, word error rate, a full timed voice turn, barge-in handling, and the number rules that make phone agents work.
+**What you build.** ShopKart's phone line: sample recordings of callers (made with a computer voice, so you can use them freely; they are not real callers), voice activity detection written from scratch, an end-of-turn rule, speech to text with Whisper, word error rate, a full timed voice turn, barge-in handling, and the number rules that make phone agents work.
 
 **Why an FDE needs it.** Voice is a common customer ask (support lines, collections, appointment booking). It fails for reasons text agents never meet: cutting people off, long silences, misheard digits, talking over the caller. Interviewers ask about latency budgets and turn-taking.
 
@@ -29,9 +29,10 @@ TTS uses macOS `say` by default (nothing to install). For a nicer voice: `uv pip
 ## Steps and checkpoints
 1. **step1_audio**: sizes and loudness. Checkpoint: 16,000 x 2 bytes = 32,000 bytes per second, 1.92 MB per minute.
 2. **step2_vad**: end of turn after 300, 600 and 900 ms of silence.
-   Checkpoint: 300 ms cuts off 4 of 5 callers; 600 ms still cuts off u2 and u4 (they pause between sentences); 900 ms is safe but adds 0.9 s before the agent can start.
+   Checkpoint: 300 ms cuts off 4 of 5 callers; 600 ms still cuts off u2 and u4 (they pause between sentences); 900 ms is safe for these five but adds 0.9 s before the agent can start.
 3. **step3_stt**: Whisper transcripts and WER. Checkpoint: note any misheard digits, and whether the order id still parses.
-4. **step4_voice_turn**: one timed turn. Checkpoint: list your stage times; which is biggest on your Mac?
+4. **step4_voice_turn**: one timed turn. Checkpoint: list your stage times; which is biggest on your Mac? Then run it with `CALLER=stranger`: no order details and no credit.
+   **step4b_caller_check**: an order number is not proof of who is calling, so a one-time code goes to the phone on the account. Checkpoint: one caller passes, four are refused.
 5. **step5_barge_in**: the caller says "yes" while the agent talks. Checkpoint: about a third of the reply was heard; that is all that goes into the history.
 6. **step6_spoken_format**: parsing spoken ids and writing for the ear. Checkpoint: 6/6.
 
@@ -49,7 +50,7 @@ TTS uses macOS `say` by default (nothing to install). For a nicer voice: `uv pip
 - Look at Pipecat or LiveKit Agents, which run this whole loop in real time over WebRTC, and map each of your steps to their components.
 
 ## Talking about it in an interview
-"I budget latency from the moment the caller stops: end-of-turn wait, STT, the model's first sentence, then TTS of that sentence, and I stream so speech starts before the reply is complete. Silence-only endpointing cuts people off at sentence pauses, so I use a short rule plus a semantic check. I support barge-in and keep only what the caller heard in the history, and I read back numbers before acting." Say "in my practice lab" unless you have shipped it.
+"I budget latency from the moment the caller stops: end-of-turn wait, STT, the model's first sentence, then TTS of that sentence, and I stream so speech starts before the reply is complete. Silence-only endpointing cuts people off at sentence pauses, so I use a short rule plus a semantic check. I support barge-in and keep only what the caller heard in the history, I check who is calling before I share an order or give money, and I read back numbers before acting." Say "in my practice lab" unless you have shipped it.
 
 ## What was and wasn't tested
-Steps 1, 2, 5 and 6, both exercises and the bug checks ran end to end here on the included recordings. Steps 3 and 4 ran with stand-ins: STT read the `.mock.txt` files (one with a deliberate "for" instead of "four"), TTS was a tone, and the model was the stand-in server. Not tested: faster-whisper, macOS `say`, real Ollama models, macOS itself.
+Steps 1, 2, 4b, 5 and 6, both exercises and the bug checks ran end to end here on the included recordings. Steps 3 and 4 ran with stand-ins: STT read the `.mock.txt` files (one with a deliberate "for" instead of "four"), TTS was a tone, and the model was the stand-in server. Not tested: faster-whisper, macOS `say`, real Ollama models, macOS itself.

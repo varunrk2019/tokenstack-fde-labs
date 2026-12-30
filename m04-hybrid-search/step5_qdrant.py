@@ -24,11 +24,18 @@ hand, sc = rrf([[c for c, _ in dense], [c for c, _ in sparse]], k=2, top=5, star
 print("Hand RRF k=2, rank 0 :", [(c, round(sc[c], 4)) for c in hand])
 print("Same order:", [c for c, _ in fused] == hand)
 print("Qdrant's default RRF counts ranks from 0 and uses a small constant, so its scores look bigger than")
-print("the k=60 version from step 3. Only the order matters.")
+print("the k=60 version from step 3. The order can differ too:")
+
+# Check 3: when the constant changes the winner. A is first in one list only; B is fifth in both.
+one, two = ["A", "x1", "x2", "x3", "B"], ["y1", "y2", "y3", "y4", "B"]
+for name, k, start in (("Qdrant's default, k=2 from 0", 2, 0), ("our version, k=60 from 1", 60, 1)):
+    _, s = rrf([one, two], k=k, start=start)
+    print(f"  {name:30} A = {s['A']:.4f}   B = {s['B']:.4f}   {'A' if s['A'] > s['B'] else 'B'} ranks higher")
+print("A small constant rewards first place; a big one rewards being in both lists. Set k yourself and measure.")
 
 try:
     fused60 = hybrid_query(h, client, q, k=5, pool=10, rrf_k=60)
     hand60, _ = rrf([[c for c, _ in dense], [c for c, _ in sparse]], k=60, top=5, start=0)
     print("\nWith Rrf(k=60):", [c for c, _ in fused60], " hand:", hand60, " same:", [c for c, _ in fused60] == hand60)
 except Exception as e:  # older Qdrant servers do not accept a custom k
-    print(f"\nCustom RRF k not supported here ({type(e).__name__}); the default is fine.")
+    print(f"\nCustom RRF k not supported here ({type(e).__name__}); measure with the default.")

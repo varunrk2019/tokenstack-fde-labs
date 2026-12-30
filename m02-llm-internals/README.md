@@ -62,7 +62,7 @@ uv run python step6_context.py b     # lost in the middle (takes a minute)
 uv run python step6_context.py c     # budget assembler, no model needed
 ```
 **Checkpoint a:** with `num_ctx=2048` the model can't find the code (the start of the prompt was cut, with no
-error); with 8,192 it answers 4817. Ollama's default context is small (a few thousand tokens, depending on version).
+error); with 8,192 it answers 4817. Ollama's default context depends on graphics memory: about 4k tokens under 24 GiB, 32k up to 48 GiB, 256k above (docs.ollama.com/context-length).
 If an agent "forgets its instructions" on long inputs, check this first.
 **Checkpoint b:** a found-count per position. Small models often miss facts in the middle. Your numbers will vary.
 **Checkpoint c:** a report of what was kept, trimmed and dropped to fit 2,500 input tokens.

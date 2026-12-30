@@ -40,7 +40,7 @@ Run each with `python3 stepN_....py`.
 4. **step4_eval**: hit@3 and MRR per question type for dense, BM25, RRF and weighted, plus an alpha sweep.
    Checkpoint: which method wins on "exact", which on "paraphrase", and does RRF match or beat the best single method on "all"? With only 4 paraphrase questions, one question moves hit@3 by 0.25, so say how sure you are.
 5. **step5_qdrant**: the same search in Qdrant: two named vectors per point, two prefetches, RRF fusion.
-   Checkpoint: "Check 1" difference about 0, and "Same order: True". If not, your sparse vectors or rank counting differ from the hand version.
+   Checkpoint: "Check 1" difference about 0, and "Same order: True". If not, your sparse vectors or rank counting differ from the hand version. "Check 3": Qdrant's default constant (k = 2, counting from 0) and k = 60 can pick different winners. Say which one you would use and how you would check.
 6. **step6_filters**: a contractor's question with staff-only documents in the way.
    Checkpoint: post-filtering leaves fewer than 4 results; pre-filtering returns 4, none of which answer the question. Say what the assistant should reply.
 
